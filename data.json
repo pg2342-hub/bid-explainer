@@ -1,0 +1,1202 @@
+{
+ "source": "Amazon Reviews 2023, Health and Personal Care (McAuley Lab)",
+ "first": "2021-07",
+ "last": "2023-06",
+ "min_reviews": 15,
+ "products": [
+  {
+   "id": "fish-oil",
+   "asin": "B0047VWYSO",
+   "name": "Liquid fish oil, 1,600 mg omega-3s",
+   "kind": "Supplement, reordered",
+   "margin": 0.65,
+   "repeat": 0.45,
+   "terms": [
+    {
+     "text": "liquid fish oil",
+     "type": "category"
+    },
+    {
+     "text": "omega 3 liquid lemon flavor",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + fish oil",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + fish oil",
+     "type": "competitor"
+    }
+   ],
+   "price": 23.8,
+   "lifetime_stars": 4.7,
+   "lifetime_reviews": 7715,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 17,
+     "stars": 4.79,
+     "window_reviews": 103,
+     "window_months": 6
+    },
+    {
+     "month": "2021-08",
+     "reviews": 13,
+     "stars": 4.71,
+     "window_reviews": 100,
+     "window_months": 6
+    },
+    {
+     "month": "2021-09",
+     "reviews": 11,
+     "stars": 4.68,
+     "window_reviews": 87,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 11,
+     "stars": 4.63,
+     "window_reviews": 82,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 12,
+     "stars": 4.61,
+     "window_reviews": 74,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 6,
+     "stars": 4.57,
+     "window_reviews": 70,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 9,
+     "stars": 4.5,
+     "window_reviews": 62,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 8,
+     "stars": 4.63,
+     "window_reviews": 57,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 15,
+     "stars": 4.51,
+     "window_reviews": 61,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 14,
+     "stars": 4.61,
+     "window_reviews": 64,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 27,
+     "stars": 4.53,
+     "window_reviews": 79,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 16,
+     "stars": 4.52,
+     "window_reviews": 89,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 12,
+     "stars": 4.5,
+     "window_reviews": 92,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 12,
+     "stars": 4.49,
+     "window_reviews": 96,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 21,
+     "stars": 4.56,
+     "window_reviews": 102,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 12,
+     "stars": 4.55,
+     "window_reviews": 100,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 10,
+     "stars": 4.57,
+     "window_reviews": 83,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 15,
+     "stars": 4.55,
+     "window_reviews": 82,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 17,
+     "stars": 4.57,
+     "window_reviews": 87,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 17,
+     "stars": 4.51,
+     "window_reviews": 92,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 16,
+     "stars": 4.52,
+     "window_reviews": 87,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 8,
+     "stars": 4.54,
+     "window_reviews": 83,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 3,
+     "stars": 4.54,
+     "window_reviews": 76,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 5,
+     "stars": 4.59,
+     "window_reviews": 66,
+     "window_months": 6
+    }
+   ]
+  },
+  {
+   "id": "magnesium-lotion",
+   "asin": "B06XXP8YRL",
+   "name": "Magnesium lotion for leg cramps",
+   "kind": "Topical, reordered",
+   "margin": 0.65,
+   "repeat": 0.35,
+   "terms": [
+    {
+     "text": "magnesium lotion",
+     "type": "category"
+    },
+    {
+     "text": "magnesium lotion for leg cramps",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + magnesium lotion",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + magnesium cream",
+     "type": "competitor"
+    }
+   ],
+   "price": 22.95,
+   "lifetime_stars": 4.5,
+   "lifetime_reviews": 3858,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 17,
+     "stars": 4.33,
+     "window_reviews": 69,
+     "window_months": 6
+    },
+    {
+     "month": "2021-08",
+     "reviews": 19,
+     "stars": 4.25,
+     "window_reviews": 73,
+     "window_months": 6
+    },
+    {
+     "month": "2021-09",
+     "reviews": 9,
+     "stars": 4.2,
+     "window_reviews": 70,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 12,
+     "stars": 4.18,
+     "window_reviews": 78,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 6,
+     "stars": 4.3,
+     "window_reviews": 74,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 7,
+     "stars": 4.47,
+     "window_reviews": 70,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 9,
+     "stars": 4.42,
+     "window_reviews": 62,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 8,
+     "stars": 4.51,
+     "window_reviews": 51,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 4,
+     "stars": 4.43,
+     "window_reviews": 46,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 4,
+     "stars": 4.5,
+     "window_reviews": 38,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 5,
+     "stars": 4.32,
+     "window_reviews": 37,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 9,
+     "stars": 4.13,
+     "window_reviews": 39,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 13,
+     "stars": 3.93,
+     "window_reviews": 43,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 15,
+     "stars": 4.06,
+     "window_reviews": 50,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 11,
+     "stars": 4.05,
+     "window_reviews": 57,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 12,
+     "stars": 4.12,
+     "window_reviews": 65,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 6,
+     "stars": 4.18,
+     "window_reviews": 66,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 8,
+     "stars": 4.26,
+     "window_reviews": 65,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 4,
+     "stars": 4.38,
+     "window_reviews": 56,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 16,
+     "stars": 4.39,
+     "window_reviews": 57,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 13,
+     "stars": 4.41,
+     "window_reviews": 59,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 9,
+     "stars": 4.39,
+     "window_reviews": 56,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 5,
+     "stars": 4.29,
+     "window_reviews": 55,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 2,
+     "stars": 4.16,
+     "window_reviews": 49,
+     "window_months": 6
+    }
+   ]
+  },
+  {
+   "id": "seat-cushion",
+   "asin": "B01CKMP406",
+   "name": "Gel grid back and seat cushion",
+   "kind": "Bought once",
+   "margin": 0.55,
+   "repeat": 0.0,
+   "terms": [
+    {
+     "text": "seat cushion for back pain",
+     "type": "category"
+    },
+    {
+     "text": "gel grid seat cushion",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + seat cushion",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + seat cushion",
+     "type": "competitor"
+    }
+   ],
+   "price": 59.0,
+   "lifetime_stars": 4.3,
+   "lifetime_reviews": 1334,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 49,
+     "stars": 3.89,
+     "window_reviews": 206,
+     "window_months": 6
+    },
+    {
+     "month": "2021-08",
+     "reviews": 65,
+     "stars": 3.83,
+     "window_reviews": 253,
+     "window_months": 6
+    },
+    {
+     "month": "2021-09",
+     "reviews": 40,
+     "stars": 3.83,
+     "window_reviews": 273,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 38,
+     "stars": 3.81,
+     "window_reviews": 284,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 37,
+     "stars": 3.78,
+     "window_reviews": 280,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 8,
+     "stars": 3.69,
+     "window_reviews": 237,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 16,
+     "stars": 3.77,
+     "window_reviews": 204,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 32,
+     "stars": 3.99,
+     "window_reviews": 171,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 24,
+     "stars": 4.0,
+     "window_reviews": 155,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 23,
+     "stars": 4.04,
+     "window_reviews": 140,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 23,
+     "stars": 4.15,
+     "window_reviews": 126,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 36,
+     "stars": 4.16,
+     "window_reviews": 154,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 20,
+     "stars": 4.22,
+     "window_reviews": 158,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 23,
+     "stars": 4.15,
+     "window_reviews": 149,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 23,
+     "stars": 4.16,
+     "window_reviews": 148,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 31,
+     "stars": 4.19,
+     "window_reviews": 156,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 25,
+     "stars": 4.16,
+     "window_reviews": 158,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 27,
+     "stars": 4.21,
+     "window_reviews": 149,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 29,
+     "stars": 4.13,
+     "window_reviews": 158,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 23,
+     "stars": 4.14,
+     "window_reviews": 158,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 31,
+     "stars": 4.1,
+     "window_reviews": 166,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 17,
+     "stars": 3.99,
+     "window_reviews": 152,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 11,
+     "stars": 3.94,
+     "window_reviews": 138,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 8,
+     "stars": 3.87,
+     "window_reviews": 119,
+     "window_months": 6
+    }
+   ]
+  },
+  {
+   "id": "foot-file",
+   "asin": "B0BFPLV1GQ",
+   "name": "Electric foot file, waterproof",
+   "kind": "Bought once",
+   "margin": 0.55,
+   "repeat": 0.05,
+   "terms": [
+    {
+     "text": "electric foot file",
+     "type": "category"
+    },
+    {
+     "text": "callus remover waterproof",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + foot file",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + callus remover",
+     "type": "competitor"
+    }
+   ],
+   "price": 16.99,
+   "lifetime_stars": 4.4,
+   "lifetime_reviews": 1104,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 3,
+     "stars": 4.75,
+     "window_reviews": 4,
+     "window_months": 60
+    },
+    {
+     "month": "2021-08",
+     "reviews": 9,
+     "stars": 4.23,
+     "window_reviews": 13,
+     "window_months": 60
+    },
+    {
+     "month": "2021-09",
+     "reviews": 7,
+     "stars": 4.25,
+     "window_reviews": 20,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 4,
+     "stars": 4.38,
+     "window_reviews": 24,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 2,
+     "stars": 4.42,
+     "window_reviews": 26,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 7,
+     "stars": 4.38,
+     "window_reviews": 32,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 11,
+     "stars": 4.5,
+     "window_reviews": 40,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 8,
+     "stars": 4.72,
+     "window_reviews": 39,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 8,
+     "stars": 4.7,
+     "window_reviews": 40,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 13,
+     "stars": 4.76,
+     "window_reviews": 49,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 10,
+     "stars": 4.7,
+     "window_reviews": 57,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 12,
+     "stars": 4.71,
+     "window_reviews": 62,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 7,
+     "stars": 4.62,
+     "window_reviews": 58,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 11,
+     "stars": 4.48,
+     "window_reviews": 61,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 8,
+     "stars": 4.49,
+     "window_reviews": 61,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 10,
+     "stars": 4.28,
+     "window_reviews": 58,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 6,
+     "stars": 4.15,
+     "window_reviews": 54,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 7,
+     "stars": 3.82,
+     "window_reviews": 49,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 8,
+     "stars": 3.84,
+     "window_reviews": 50,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 5,
+     "stars": 3.68,
+     "window_reviews": 44,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 7,
+     "stars": 3.67,
+     "window_reviews": 43,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 4,
+     "stars": 3.43,
+     "window_reviews": 37,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 2,
+     "stars": 3.33,
+     "window_reviews": 33,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 0,
+     "stars": 3.58,
+     "window_reviews": 26,
+     "window_months": 6
+    }
+   ]
+  },
+  {
+   "id": "panty-liners",
+   "asin": "B0C26471T8",
+   "name": "Organic herbal panty liners",
+   "kind": "Low price, reordered",
+   "margin": 0.6,
+   "repeat": 0.5,
+   "terms": [
+    {
+     "text": "organic panty liners",
+     "type": "category"
+    },
+    {
+     "text": "herbal panty liners",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + panty liners",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + liners",
+     "type": "competitor"
+    }
+   ],
+   "price": 7.19,
+   "lifetime_stars": 4.6,
+   "lifetime_reviews": 4878,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 10,
+     "stars": 3.58,
+     "window_reviews": 38,
+     "window_months": 6
+    },
+    {
+     "month": "2021-08",
+     "reviews": 16,
+     "stars": 3.67,
+     "window_reviews": 48,
+     "window_months": 6
+    },
+    {
+     "month": "2021-09",
+     "reviews": 8,
+     "stars": 3.81,
+     "window_reviews": 52,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 12,
+     "stars": 3.55,
+     "window_reviews": 56,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 13,
+     "stars": 3.43,
+     "window_reviews": 61,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 11,
+     "stars": 3.61,
+     "window_reviews": 70,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 4,
+     "stars": 3.72,
+     "window_reviews": 64,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 10,
+     "stars": 3.59,
+     "window_reviews": 58,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 10,
+     "stars": 3.32,
+     "window_reviews": 60,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 14,
+     "stars": 3.77,
+     "window_reviews": 62,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 11,
+     "stars": 3.85,
+     "window_reviews": 60,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 13,
+     "stars": 3.71,
+     "window_reviews": 62,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 14,
+     "stars": 3.61,
+     "window_reviews": 72,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 16,
+     "stars": 3.26,
+     "window_reviews": 78,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 16,
+     "stars": 3.23,
+     "window_reviews": 84,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 19,
+     "stars": 3.08,
+     "window_reviews": 89,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 14,
+     "stars": 3.05,
+     "window_reviews": 92,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 17,
+     "stars": 3.06,
+     "window_reviews": 96,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 10,
+     "stars": 3.08,
+     "window_reviews": 92,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 6,
+     "stars": 3.32,
+     "window_reviews": 82,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 18,
+     "stars": 3.56,
+     "window_reviews": 84,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 7,
+     "stars": 3.6,
+     "window_reviews": 72,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 0,
+     "stars": 3.62,
+     "window_reviews": 58,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 6,
+     "stars": 3.55,
+     "window_reviews": 47,
+     "window_months": 6
+    }
+   ]
+  },
+  {
+   "id": "electrolyte-drops",
+   "asin": "B09XFC1X43",
+   "name": "Coconut water electrolyte drops, 2 pack",
+   "kind": "Supplement, reordered",
+   "margin": 0.65,
+   "repeat": 0.35,
+   "terms": [
+    {
+     "text": "electrolyte drops",
+     "type": "category"
+    },
+    {
+     "text": "coconut water drops",
+     "type": "feature"
+    },
+    {
+     "text": "your brand + electrolyte drops",
+     "type": "brand"
+    },
+    {
+     "text": "a rival brand + electrolyte drops",
+     "type": "competitor"
+    }
+   ],
+   "price": 39.99,
+   "lifetime_stars": 4.4,
+   "lifetime_reviews": 2165,
+   "series": [
+    {
+     "month": "2021-07",
+     "reviews": 6,
+     "stars": 4.0,
+     "window_reviews": 40,
+     "window_months": 6
+    },
+    {
+     "month": "2021-08",
+     "reviews": 7,
+     "stars": 3.88,
+     "window_reviews": 43,
+     "window_months": 6
+    },
+    {
+     "month": "2021-09",
+     "reviews": 4,
+     "stars": 3.82,
+     "window_reviews": 44,
+     "window_months": 6
+    },
+    {
+     "month": "2021-10",
+     "reviews": 6,
+     "stars": 3.62,
+     "window_reviews": 42,
+     "window_months": 6
+    },
+    {
+     "month": "2021-11",
+     "reviews": 4,
+     "stars": 3.5,
+     "window_reviews": 40,
+     "window_months": 6
+    },
+    {
+     "month": "2021-12",
+     "reviews": 4,
+     "stars": 3.58,
+     "window_reviews": 31,
+     "window_months": 6
+    },
+    {
+     "month": "2022-01",
+     "reviews": 6,
+     "stars": 3.77,
+     "window_reviews": 31,
+     "window_months": 6
+    },
+    {
+     "month": "2022-02",
+     "reviews": 4,
+     "stars": 4.07,
+     "window_reviews": 28,
+     "window_months": 6
+    },
+    {
+     "month": "2022-03",
+     "reviews": 4,
+     "stars": 4.21,
+     "window_reviews": 28,
+     "window_months": 6
+    },
+    {
+     "month": "2022-04",
+     "reviews": 7,
+     "stars": 4.41,
+     "window_reviews": 29,
+     "window_months": 6
+    },
+    {
+     "month": "2022-05",
+     "reviews": 5,
+     "stars": 4.3,
+     "window_reviews": 30,
+     "window_months": 6
+    },
+    {
+     "month": "2022-06",
+     "reviews": 5,
+     "stars": 4.13,
+     "window_reviews": 31,
+     "window_months": 6
+    },
+    {
+     "month": "2022-07",
+     "reviews": 5,
+     "stars": 3.87,
+     "window_reviews": 30,
+     "window_months": 6
+    },
+    {
+     "month": "2022-08",
+     "reviews": 8,
+     "stars": 3.76,
+     "window_reviews": 34,
+     "window_months": 6
+    },
+    {
+     "month": "2022-09",
+     "reviews": 6,
+     "stars": 3.61,
+     "window_reviews": 36,
+     "window_months": 6
+    },
+    {
+     "month": "2022-10",
+     "reviews": 4,
+     "stars": 3.45,
+     "window_reviews": 33,
+     "window_months": 6
+    },
+    {
+     "month": "2022-11",
+     "reviews": 7,
+     "stars": 3.29,
+     "window_reviews": 35,
+     "window_months": 6
+    },
+    {
+     "month": "2022-12",
+     "reviews": 8,
+     "stars": 3.39,
+     "window_reviews": 38,
+     "window_months": 6
+    },
+    {
+     "month": "2023-01",
+     "reviews": 6,
+     "stars": 3.54,
+     "window_reviews": 39,
+     "window_months": 6
+    },
+    {
+     "month": "2023-02",
+     "reviews": 4,
+     "stars": 3.29,
+     "window_reviews": 35,
+     "window_months": 6
+    },
+    {
+     "month": "2023-03",
+     "reviews": 9,
+     "stars": 3.32,
+     "window_reviews": 38,
+     "window_months": 6
+    },
+    {
+     "month": "2023-04",
+     "reviews": 3,
+     "stars": 3.16,
+     "window_reviews": 37,
+     "window_months": 6
+    },
+    {
+     "month": "2023-05",
+     "reviews": 0,
+     "stars": 3.37,
+     "window_reviews": 30,
+     "window_months": 6
+    },
+    {
+     "month": "2023-06",
+     "reviews": 1,
+     "stars": 3.22,
+     "window_reviews": 23,
+     "window_months": 6
+    }
+   ]
+  }
+ ]
+}
