@@ -85,13 +85,21 @@ def main(low_path: str, summary_path: str, out_path: str) -> None:
     low = json.load(open(low_path))
     rows = {r["id"]: r for r in json.load(open(summary_path))["rows"]}
     out = {}
+    try:
+        prev = json.load(open(out_path))
+    except (OSError, ValueError):
+        prev = {}
     for pid, block in low.items():
         r = rows[pid]
         facts = {"product": r["name"], "price": r["price"], "from_month": r["month_first"], "to_month": r["month_last"],
                  "stars_from": r["stars_first"], "stars_to": r["stars_last"], "top_of_search_bid_from": r["top_bid_first"],
                  "top_of_search_bid_to": r["top_bid_last"], "bid_change_pct": r["change_pct"],
                  "written_reviews_in_window": block["all_in_window"], "one_and_two_star_reviews": len(block["low"])}
-        allowed = fmt_allowed(facts) | {abs(float(facts["bid_change_pct"]))}
+        allowed = fmt_allowed(facts) | {abs(float(facts["bid_change_pct"])), 1.0, 2.0}  # 1 and 2 star
+        if prev.get(pid, {}).get("note") and prev[pid]["facts"] == facts:
+            out[pid] = prev[pid]
+            print(pid, "kept")
+            continue
         user = json.dumps({"facts": facts, "reviews": block["low"]}, indent=1)
         msgs = [{"role": "user", "content": user}]
         for attempt in (1, 2):
