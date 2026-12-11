@@ -13,12 +13,66 @@
    "written_reviews_in_window": 75,
    "one_and_two_star_reviews": 20
   },
-  "tries": 2,
-  "problems": [
-   "number not in the JSON: 1"
-  ],
-  "note": null,
-  "themes": []
+  "tries": 1,
+  "problems": [],
+  "note": "Between 2022-06 and 2023-06 the waterproof electric foot file fell from 4.71 to 3.58 stars, and in the 1 and 2 star reviews, 8 of the 20 say the unit broke or stopped working and 6 of the 20 say the battery dies or stops charging. Another 3 of the 20 raise safety worries such as a unit that would not shut off, a charging cord that got very hot and torn skin, and 2 of the 20 got a product that was used or missing parts. Because the lower rating means fewer shoppers buy after they click, we cut the top of search bid from $0.34 to $0.21 so we are not paying for premium placement that no longer pays back. We recommend the brand take the motor, battery and power switch failures to its manufacturer and check that returned units are not resold as new, since better ads cannot fix a product that stops working.",
+  "themes": [
+   {
+    "theme": "Breaks or stops working",
+    "review_ids": [
+     "foot-file-1",
+     "foot-file-6",
+     "foot-file-11",
+     "foot-file-12",
+     "foot-file-14",
+     "foot-file-17",
+     "foot-file-18",
+     "foot-file-20"
+    ],
+    "quote": "Broke the first time I tried to change the attachment",
+    "quote_review_id": "foot-file-12",
+    "count": 8,
+    "quote_month": "2023-04"
+   },
+   {
+    "theme": "Battery dies or stops charging",
+    "review_ids": [
+     "foot-file-3",
+     "foot-file-4",
+     "foot-file-7",
+     "foot-file-8",
+     "foot-file-13",
+     "foot-file-16"
+    ],
+    "quote": "Less than 90 days and it stopped charging the battery.",
+    "quote_review_id": "foot-file-13",
+    "count": 6,
+    "quote_month": "2023-04"
+   },
+   {
+    "theme": "Safety worries like overheating, no shut off, torn skin",
+    "review_ids": [
+     "foot-file-2",
+     "foot-file-9",
+     "foot-file-15"
+    ],
+    "quote": "The outlet cord was SUPER hot.",
+    "quote_review_id": "foot-file-9",
+    "count": 3,
+    "quote_month": "2022-12"
+   },
+   {
+    "theme": "Arrived used or missing parts",
+    "review_ids": [
+     "foot-file-10",
+     "foot-file-19"
+    ],
+    "quote": "Really disappointed and disgusted I would be sent a used product.",
+    "quote_review_id": "foot-file-19",
+    "count": 2,
+    "quote_month": "2022-10"
+   }
+  ]
  },
  "electrolyte-drops": {
   "facts": {
