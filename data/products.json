@@ -1,0 +1,14 @@
+[
+ {"id":"fish-oil","asin":"B0047VWYSO","name":"Liquid fish oil, 1,600 mg omega-3s","kind":"Supplement, reordered","margin":0.65,"repeat":0.45,
+  "terms":[{"text":"liquid fish oil","type":"category"},{"text":"omega 3 liquid lemon flavor","type":"feature"},{"text":"your brand + fish oil","type":"brand"},{"text":"a rival brand + fish oil","type":"competitor"}]},
+ {"id":"magnesium-lotion","asin":"B06XXP8YRL","name":"Magnesium lotion for leg cramps","kind":"Topical, reordered","margin":0.65,"repeat":0.35,
+  "terms":[{"text":"magnesium lotion","type":"category"},{"text":"magnesium lotion for leg cramps","type":"feature"},{"text":"your brand + magnesium lotion","type":"brand"},{"text":"a rival brand + magnesium cream","type":"competitor"}]},
+ {"id":"seat-cushion","asin":"B01CKMP406","name":"Gel grid back and seat cushion","kind":"Bought once","margin":0.55,"repeat":0.0,
+  "terms":[{"text":"seat cushion for back pain","type":"category"},{"text":"gel grid seat cushion","type":"feature"},{"text":"your brand + seat cushion","type":"brand"},{"text":"a rival brand + seat cushion","type":"competitor"}]},
+ {"id":"foot-file","asin":"B0BFPLV1GQ","name":"Electric foot file, waterproof","kind":"Bought once","margin":0.55,"repeat":0.05,
+  "terms":[{"text":"electric foot file","type":"category"},{"text":"callus remover waterproof","type":"feature"},{"text":"your brand + foot file","type":"brand"},{"text":"a rival brand + callus remover","type":"competitor"}]},
+ {"id":"panty-liners","asin":"B0C26471T8","name":"Organic herbal panty liners","kind":"Low price, reordered","margin":0.6,"repeat":0.5,
+  "terms":[{"text":"organic panty liners","type":"category"},{"text":"herbal panty liners","type":"feature"},{"text":"your brand + panty liners","type":"brand"},{"text":"a rival brand + liners","type":"competitor"}]},
+ {"id":"electrolyte-drops","asin":"B09XFC1X43","name":"Coconut water electrolyte drops, 2 pack","kind":"Supplement, reordered","margin":0.65,"repeat":0.35,
+  "terms":[{"text":"electrolyte drops","type":"category"},{"text":"coconut water drops","type":"feature"},{"text":"your brand + electrolyte drops","type":"brand"},{"text":"a rival brand + electrolyte drops","type":"competitor"}]}
+]

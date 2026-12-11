@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head>
+<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bid Explainer</title>
+<meta name="description" content="Pick a real Amazon product and a search term, change margin, repeat rate and stock, and see what a click is worth, the bid that follows, and why in plain words.">
+<style>
+/* Shared demo layout, copied from the approved pilots. */
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:40em}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+@media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px;order:2}}
+
+/* ---- page-specific rules ---- */
+.content,.side,.compose,.out{min-width:0}
+.desk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 24px;align-items:start;margin-top:28px}
+.compose{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 22px}
+.compose h2,.out h2{all:unset;display:block;font:500 15px/1.3 var(--sans);margin:0 0 4px}
+.flabel{display:block;font:500 13px/1.3 var(--sans);margin:18px 0 8px}
+.flabel:first-of-type{margin-top:0}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.prods button{all:unset;box-sizing:border-box;cursor:pointer;padding:9px 11px;border:1px solid var(--rule);border-radius:12px;background:#fff;font-size:13.5px;line-height:1.3;min-width:0}
+.prods button small{display:block;color:var(--ink-2);font:12px/1.4 var(--mono);margin-top:3px}
+.prods button[aria-checked=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.prods button:focus-visible,.terms button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.terms{display:grid;gap:6px}
+.terms button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:10px;padding:8px 11px;border:1px solid var(--rule);border-radius:10px;background:#fff;font-size:14px}
+.terms button span{font:12px/1.6 var(--mono);color:var(--ink-2);white-space:nowrap}
+.terms button[aria-checked=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.knob{margin:16px 0 0}
+.knob label{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:6px}
+.knob output{font:500 13px/1.4 var(--mono);white-space:nowrap}
+.knob input{width:100%;margin:0;accent-color:var(--ink)}
+.knob p{margin:4px 0 0;font-size:13px;color:var(--ink-2)}
+.goalrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.goalrow .seg button{min-height:30px;font-size:13px}
+.out{border:1px solid var(--rule);border-radius:16px;background:#fff;box-shadow:0 1px 0 rgb(27 26 23/.04),0 24px 48px -32px rgb(27 26 23/.35);overflow:hidden}
+.ohead{padding:20px 24px 14px;border-bottom:1px solid var(--rule)}
+.ohead p{margin:4px 0 0;font-size:13.5px;color:var(--ink-2)}
+.bids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.bid{padding:16px 20px;min-width:0}
+.bid+.bid{border-left:1px solid var(--rule-soft)}
+.bid h3{margin:0 0 8px;font:500 13.5px/1.3 var(--sans)}
+.big{font:300 40px/1 var(--serif);font-variant-numeric:tabular-nums}
+.bid p{margin:8px 0 0;font-size:13px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.flag{display:block;margin:0 20px 16px;padding:9px 12px;border-radius:10px;font:500 13px/1.4 var(--sans)}
+.flag.ok{background:var(--green-wash);color:var(--green)}
+.flag.risk{background:var(--ink);color:var(--paper)}
+.flag.part{border:1.5px dashed var(--ink);color:var(--ink)}
+.math{border-top:1px solid var(--rule);padding:14px 20px 6px}
+.math h3,.ask h3,.trail h3{margin:0 0 8px;font:500 13.5px/1.3 var(--sans)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin:0;padding:6px 0;line-height:1.35;border-top:1px solid var(--rule-soft);font-size:14px}
+.steps li:first-child{border-top:0}
+.steps li span{color:var(--ink-2)}
+.steps li b{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.steps li.tot b{font:300 20px/1 var(--serif)}
+.steps li small{grid-column:1/-1;color:var(--ink-2);font-size:12.5px;margin:1px 0 0}
+.trail{border-top:1px solid var(--rule);padding:14px 20px 12px}
+.trail svg{display:block;width:100%;height:auto;touch-action:none;cursor:pointer}
+.trail text{font:11px var(--mono);fill:var(--ink-2)}
+.trail .scrub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--ink-2);margin-top:6px}
+.trail input{width:100%;margin:6px 0 0;accent-color:var(--ink)}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-2);margin-top:4px}
+.keys i{display:inline-block;width:18px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+.ask{border-top:1px solid var(--rule);padding:14px 20px 18px;background:#f7f7f5}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{all:unset;cursor:pointer;padding:7px 11px;border:1px solid var(--rule);border-radius:999px;background:#fff;font-size:13px;line-height:1.3}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chips button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.answer{margin:12px 0 0;font-size:15px;line-height:1.55;max-width:42em}
+.answer .meta{display:block;margin-top:8px;font:12px/1.5 var(--mono);color:var(--ink-2)}
+.answer .reset{all:unset;cursor:pointer;text-decoration:underline;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 0}
+.facts div{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}
+.facts b{display:block;font:300 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.facts span{font-size:14px;color:var(--ink-2)}
+.steps3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.steps3 div{border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
+.steps3 h3{margin:0 0 6px;font:300 20px/1.2 var(--serif)}
+.steps3 p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.lim{font-size:15px;max-width:44em}
+.lim li{margin:6px 0}
+@media (max-width:1000px){.desk{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.bids{grid-template-columns:minmax(0,1fr)}.bid+.bid{border-left:0;border-top:1px solid var(--rule-soft)}.facts,.steps3{grid-template-columns:minmax(0,1fr)}.compose{padding:16px}.prods{grid-template-columns:minmax(0,1fr)}.big{font-size:34px}}
+</style></head><body>
+<!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="https://pranavgudise.dev/"><svg class="demo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><g class="n"><path class="f" d="M15.5 8.5 L 13.4 13.4 L 8.5 15.5 L 10.6 10.6 Z"/></g><circle class="p" cx="12" cy="12" r=".7"/></svg><span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/bid-explainer">Code on GitHub</a></header><!-- /demo-chrome -->
+
+<main>
+<div class="head">
+<h1>Bid Explainer</h1>
+<p class="lead">Pick one of six real Amazon products and a search term. Change the numbers a brand actually knows, like margin, repeat orders and days of stock, and see what a click is worth in each ad placement, the bid that follows, and why, in plain words.</p>
+</div>
+
+<section class="desk" id="tool" aria-label="Work out a bid">
+ <div class="compose">
+  <span class="flabel" id="plab">Product</span>
+  <div class="prods" id="prods" role="radiogroup" aria-labelledby="plab"></div>
+  <span class="flabel" id="tlab">Search term</span>
+  <div class="terms" id="terms" role="radiogroup" aria-labelledby="tlab"></div>
+  <div class="knob">
+   <label for="margin">Margin before Amazon fees <output id="marginv"></output></label>
+   <input id="margin" type="range" min="20" max="85" step="1">
+   <p>Price minus what the product costs you to make and ship in.</p>
+  </div>
+  <div class="goalrow">
+   <span style="font-size:14px">Bid for</span>
+   <div class="seg" id="goal" role="radiogroup" aria-label="Goal">
+    <button type="button" role="radio" data-v="profit" aria-checked="true">Profit</button>
+    <button type="button" role="radio" data-v="cac" aria-checked="false">A target cost per new customer</button>
+   </div>
+  </div>
+  <div class="knob" id="repeatk">
+   <label for="repeat">Customers who order again <output id="repeatv"></output></label>
+   <input id="repeat" type="range" min="0" max="80" step="5">
+   <p>Each repeat order brings profit without another ad click.</p>
+  </div>
+  <div class="knob" id="cack" hidden>
+   <label for="cac">Target cost per new customer <output id="cacv"></output></label>
+   <input id="cac" type="range" min="2" max="60" step="1">
+   <p>What the brand will pay to win one new customer, whatever one order earns.</p>
+  </div>
+  <div class="knob">
+   <label for="cover">Days of stock left <output id="coverv"></output></label>
+   <input id="cover" type="range" min="0" max="90" step="1">
+   <p>A reorder takes <span id="leadv"></span> days to arrive. Clicks you cannot ship are not worth buying.</p>
+  </div>
+ </div>
+
+ <article class="out" aria-live="polite">
+  <div class="ohead"><h2 id="otitle"></h2><p id="osub"></p></div>
+  <div class="bids" id="bids"></div>
+  <div id="flag"></div>
+  <div class="math"><h3>How the bid is worked out</h3><ul class="steps" id="steps"></ul></div>
+  <div class="trail">
+   <h3>The same bid over two years of real reviews</h3>
+   <div id="chart"></div>
+   <input id="month" type="range" min="0" step="1" aria-label="Month of reviews used">
+   <div class="scrub"><span id="monthv"></span><span id="monthn"></span></div>
+  </div>
+  <div class="ask">
+   <h3>Ask why</h3>
+   <div class="chips" id="chips"></div>
+   <div class="answer" id="answer"></div>
+  </div>
+ </article>
+</section>
+
+<div class="layout">
+<div class="content">
+ <h2 id="found">What the real products show</h2>
+ <p class="point">Each product's price and review history are real. With the same assumptions for every product, three things stand out.</p>
+ <div class="facts" id="facts"></div>
+
+ <h2 id="how">How it works</h2>
+ <div class="steps3">
+  <div><h3>1. Profit per order</h3><p>Price, minus product cost from your margin, minus Amazon's referral fee (8% at $10 or less in this category, 15% above), minus an estimated fulfillment fee.</p></div>
+  <div><h3>2. Value of a new customer</h3><p>Bidding for profit, that is profit per order times the orders a new customer places in a year, since repeat orders need no ad. Bidding to a target, it is the target itself.</p></div>
+  <div><h3>3. Value of a click</h3><p>The share of clicks that buy, set by term type, placement and the star rating of the last six months of reviews, times the value of a new customer.</p></div>
+  <div><h3>4. The bid</h3><p>In a second-price auction the best bid is the click's value, since you pay a bit less than you bid. When stock will run out before a reorder lands, the bid is cut, to zero at 3 days left.</p></div>
+ </div>
+ <p class="note">"Ask why" answers were written ahead of time by Claude for each product's default settings, from the same numbers the page shows. Code checks every number in an answer against the bid math and keeps the answer only if each one matches. The breakdown above the answers is code and always follows your settings.</p>
+
+ <h2 id="limits">Limits</h2>
+ <ul class="lim">
+  <li>Conversion rates by term type and placement, the fulfillment fees, and the size of the rating effect are assumptions, the same for every product. A real account would fit them from its own search-term reports.</li>
+  <li>The rating uses reviews with text from the public dataset, which may differ from the star rating a shopper sees.</li>
+  <li>One product, one term and one placement at a time. Real bids also move with the hour, the competition and budgets, which this page leaves out.</li>
+  <li>The products are real listings, shown by type only. Their margins, repeat rates and stock are invented defaults you can change.</li>
+ </ul>
+</div>
+
+<aside class="side" aria-label="About this build">
+ <nav aria-label="On this page"><a href="#tool">Work out a bid</a><a href="#found">What the real products show</a><a href="#how">How it works</a><a href="#limits">Limits</a></nav>
+ <div><h3>Data</h3><p>Prices, lifetime ratings and dated reviews of six real listings come from Amazon Reviews 2023, Health and Personal Care (McAuley Lab, UC San Diego). Referral fee rates follow Amazon's public fee table for the category. Margins, repeat rates, stock, conversion rates and fulfillment fees are assumptions. Search terms are written from the product titles.</p></div>
+ <div><h3>Run it yourself</h3><p>Python 3 and Node, no other packages for the page.</p><pre>python3 scripts/prep.py meta.jsonl.gz reviews.jsonl.gz docs/data.json
+node scripts/report.js
+node --test tests/*.test.js
+python3 scripts/ask.py data/ask_context.json docs/answers.json</pre></div>
+ <div><a class="pill" href="https://github.com/pg2342-hub/bid-explainer">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<!-- demo-chrome --><footer class="demo-foot"><span>A working build by <a href="https://pranavgudise.dev/">Pranav Gudise</a>. Synthetic or public data only.</span><a href="https://github.com/pg2342-hub/bid-explainer">github.com/pg2342-hub/bid-explainer</a></footer><!-- /demo-chrome -->
+</body></html>

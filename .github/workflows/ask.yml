@@ -1,0 +1,24 @@
+name: Write Ask why answers
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install anthropic
+      - run: node scripts/context.js
+      - run: python3 scripts/ask.py data/ask_context.json docs/answers.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add docs/answers.json data/ask_context.json
+          git commit -m "Write Ask why answers" || echo "no change"
+          git push

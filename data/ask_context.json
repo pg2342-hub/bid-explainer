@@ -1,0 +1,716 @@
+[
+ {
+  "id": "fish-oil",
+  "name": "Liquid fish oil, 1,600 mg omega-3s",
+  "kind": "Supplement, reordered",
+  "now": {
+   "month": "2023-06",
+   "price": 23.8,
+   "stars_last_6_months": 4.59,
+   "term": "liquid fish oil",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.33,
+   "amazon_referral_fee": 3.57,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.8,
+   "repeat_rate": 0.45,
+   "orders_per_new_customer_in_a_year": 1.81,
+   "value_per_new_customer": 14.13,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 11.4,
+     "value_per_click": 1.61,
+     "bid": 1.61
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 8.8,
+     "value_per_click": 1.24,
+     "bid": 1.24
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 6.1,
+     "value_per_click": 0.87,
+     "bid": 0.87
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 23.8,
+   "stars_last_6_months": 4.79,
+   "term": "liquid fish oil",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.33,
+   "amazon_referral_fee": 3.57,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.8,
+   "repeat_rate": 0.45,
+   "orders_per_new_customer_in_a_year": 1.81,
+   "value_per_new_customer": 14.13,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 12.2,
+     "value_per_click": 1.72,
+     "bid": 1.72
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 9.4,
+     "value_per_click": 1.32,
+     "bid": 1.32
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 6.6,
+     "value_per_click": 0.93,
+     "bid": 0.93
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 23.8,
+   "stars_last_6_months": 4.59,
+   "term": "liquid fish oil",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.33,
+   "amazon_referral_fee": 3.57,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.8,
+   "repeat_rate": 0.45,
+   "orders_per_new_customer_in_a_year": 1.81,
+   "value_per_new_customer": 14.13,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 11.4,
+     "value_per_click": 1.61,
+     "bid": 0.63
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 8.8,
+     "value_per_click": 1.24,
+     "bid": 0.48
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 6.1,
+     "value_per_click": 0.87,
+     "bid": 0.34
+    }
+   ]
+  },
+  "lifetime_stars": 4.7
+ },
+ {
+  "id": "magnesium-lotion",
+  "name": "Magnesium lotion for leg cramps",
+  "kind": "Topical, reordered",
+  "now": {
+   "month": "2023-06",
+   "price": 22.95,
+   "stars_last_6_months": 4.16,
+   "term": "magnesium lotion",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.03,
+   "amazon_referral_fee": 3.44,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.38,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 11.34,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 9.7,
+     "value_per_click": 1.1,
+     "bid": 1.1
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 7.5,
+     "value_per_click": 0.85,
+     "bid": 0.85
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 5.2,
+     "value_per_click": 0.59,
+     "bid": 0.59
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 22.95,
+   "stars_last_6_months": 4.33,
+   "term": "magnesium lotion",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.03,
+   "amazon_referral_fee": 3.44,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.38,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 11.34,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 10.4,
+     "value_per_click": 1.18,
+     "bid": 1.18
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 8,
+     "value_per_click": 0.91,
+     "bid": 0.91
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 5.6,
+     "value_per_click": 0.63,
+     "bid": 0.63
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 22.95,
+   "stars_last_6_months": 4.16,
+   "term": "magnesium lotion",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 8.03,
+   "amazon_referral_fee": 3.44,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 7.38,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 11.34,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 9.7,
+     "value_per_click": 1.1,
+     "bid": 0.43
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 7.5,
+     "value_per_click": 0.85,
+     "bid": 0.33
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 5.2,
+     "value_per_click": 0.59,
+     "bid": 0.23
+    }
+   ]
+  },
+  "lifetime_stars": 4.5
+ },
+ {
+  "id": "seat-cushion",
+  "name": "Gel grid back and seat cushion",
+  "kind": "Bought once",
+  "now": {
+   "month": "2023-06",
+   "price": 59,
+   "stars_last_6_months": 3.87,
+   "term": "seat cushion for back pain",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 26.55,
+   "amazon_referral_fee": 8.85,
+   "fulfillment_fee_estimate": 6.4,
+   "profit_per_order": 17.2,
+   "repeat_rate": 0,
+   "orders_per_new_customer_in_a_year": 1,
+   "value_per_new_customer": 17.2,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 8.6,
+     "value_per_click": 1.48,
+     "bid": 1.48
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 6.6,
+     "value_per_click": 1.14,
+     "bid": 1.14
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4.6,
+     "value_per_click": 0.8,
+     "bid": 0.8
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 59,
+   "stars_last_6_months": 3.89,
+   "term": "seat cushion for back pain",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 26.55,
+   "amazon_referral_fee": 8.85,
+   "fulfillment_fee_estimate": 6.4,
+   "profit_per_order": 17.2,
+   "repeat_rate": 0,
+   "orders_per_new_customer_in_a_year": 1,
+   "value_per_new_customer": 17.2,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 8.7,
+     "value_per_click": 1.49,
+     "bid": 1.49
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 6.7,
+     "value_per_click": 1.15,
+     "bid": 1.15
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4.7,
+     "value_per_click": 0.8,
+     "bid": 0.8
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 59,
+   "stars_last_6_months": 3.87,
+   "term": "seat cushion for back pain",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 26.55,
+   "amazon_referral_fee": 8.85,
+   "fulfillment_fee_estimate": 6.4,
+   "profit_per_order": 17.2,
+   "repeat_rate": 0,
+   "orders_per_new_customer_in_a_year": 1,
+   "value_per_new_customer": 17.2,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 8.6,
+     "value_per_click": 1.48,
+     "bid": 0.58
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 6.6,
+     "value_per_click": 1.14,
+     "bid": 0.44
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4.6,
+     "value_per_click": 0.8,
+     "bid": 0.31
+    }
+   ]
+  },
+  "lifetime_stars": 4.3
+ },
+ {
+  "id": "foot-file",
+  "name": "Electric foot file, waterproof",
+  "kind": "Bought once",
+  "now": {
+   "month": "2023-06",
+   "price": 16.99,
+   "stars_last_6_months": 3.58,
+   "term": "electric foot file",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 7.65,
+   "amazon_referral_fee": 2.55,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 2.7,
+   "repeat_rate": 0.05,
+   "orders_per_new_customer_in_a_year": 1.05,
+   "value_per_new_customer": 2.84,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 7.5,
+     "value_per_click": 0.21,
+     "bid": 0.21
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 5.8,
+     "value_per_click": 0.16,
+     "bid": 0.16
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4,
+     "value_per_click": 0.11,
+     "bid": 0.11
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 16.99,
+   "stars_last_6_months": 4.75,
+   "term": "electric foot file",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 7.65,
+   "amazon_referral_fee": 2.55,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 2.7,
+   "repeat_rate": 0.05,
+   "orders_per_new_customer_in_a_year": 1.05,
+   "value_per_new_customer": 2.84,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 12,
+     "value_per_click": 0.34,
+     "bid": 0.34
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 9.2,
+     "value_per_click": 0.26,
+     "bid": 0.26
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 6.5,
+     "value_per_click": 0.18,
+     "bid": 0.18
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 16.99,
+   "stars_last_6_months": 3.58,
+   "term": "electric foot file",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.55,
+   "product_cost": 7.65,
+   "amazon_referral_fee": 2.55,
+   "fulfillment_fee_estimate": 4.1,
+   "profit_per_order": 2.7,
+   "repeat_rate": 0.05,
+   "orders_per_new_customer_in_a_year": 1.05,
+   "value_per_new_customer": 2.84,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 7.5,
+     "value_per_click": 0.21,
+     "bid": 0.08
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 5.8,
+     "value_per_click": 0.16,
+     "bid": 0.06
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4,
+     "value_per_click": 0.11,
+     "bid": 0.04
+    }
+   ]
+  },
+  "lifetime_stars": 4.4
+ },
+ {
+  "id": "panty-liners",
+  "name": "Organic herbal panty liners",
+  "kind": "Low price, reordered",
+  "now": {
+   "month": "2023-06",
+   "price": 7.19,
+   "stars_last_6_months": 3.55,
+   "term": "organic panty liners",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.6,
+   "product_cost": 2.88,
+   "amazon_referral_fee": 0.58,
+   "fulfillment_fee_estimate": 3.3,
+   "profit_per_order": 0.44,
+   "repeat_rate": 0.5,
+   "orders_per_new_customer_in_a_year": 1.98,
+   "value_per_new_customer": 0.87,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 7.4,
+     "value_per_click": 0.06,
+     "bid": 0.06
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 5.7,
+     "value_per_click": 0.05,
+     "bid": 0.05
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4,
+     "value_per_click": 0.03,
+     "bid": 0.03
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 7.19,
+   "stars_last_6_months": 3.58,
+   "term": "organic panty liners",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.6,
+   "product_cost": 2.88,
+   "amazon_referral_fee": 0.58,
+   "fulfillment_fee_estimate": 3.3,
+   "profit_per_order": 0.44,
+   "repeat_rate": 0.5,
+   "orders_per_new_customer_in_a_year": 1.98,
+   "value_per_new_customer": 0.87,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 7.5,
+     "value_per_click": 0.07,
+     "bid": 0.07
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 5.8,
+     "value_per_click": 0.05,
+     "bid": 0.05
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4,
+     "value_per_click": 0.04,
+     "bid": 0.04
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 7.19,
+   "stars_last_6_months": 3.55,
+   "term": "organic panty liners",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.6,
+   "product_cost": 2.88,
+   "amazon_referral_fee": 0.58,
+   "fulfillment_fee_estimate": 3.3,
+   "profit_per_order": 0.44,
+   "repeat_rate": 0.5,
+   "orders_per_new_customer_in_a_year": 1.98,
+   "value_per_new_customer": 0.87,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 7.4,
+     "value_per_click": 0.06,
+     "bid": 0.02
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 5.7,
+     "value_per_click": 0.05,
+     "bid": 0.02
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4,
+     "value_per_click": 0.03,
+     "bid": 0.01
+    }
+   ]
+  },
+  "lifetime_stars": 4.6
+ },
+ {
+  "id": "electrolyte-drops",
+  "name": "Coconut water electrolyte drops, 2 pack",
+  "kind": "Supplement, reordered",
+  "now": {
+   "month": "2023-06",
+   "price": 39.99,
+   "stars_last_6_months": 3.22,
+   "term": "electrolyte drops",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 14,
+   "amazon_referral_fee": 6,
+   "fulfillment_fee_estimate": 5.2,
+   "profit_per_order": 14.8,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 22.75,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 6.1,
+     "value_per_click": 1.39,
+     "bid": 1.39
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 4.7,
+     "value_per_click": 1.07,
+     "bid": 1.07
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 3.3,
+     "value_per_click": 0.75,
+     "bid": 0.75
+    }
+   ]
+  },
+  "earlier": {
+   "month": "2021-07",
+   "price": 39.99,
+   "stars_last_6_months": 4,
+   "term": "electrolyte drops",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 14,
+   "amazon_referral_fee": 6,
+   "fulfillment_fee_estimate": 5.2,
+   "profit_per_order": 14.8,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 22.75,
+   "days_of_stock": 45,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 1,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 9.1,
+     "value_per_click": 2.07,
+     "bid": 2.07
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 7,
+     "value_per_click": 1.6,
+     "bid": 1.6
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 4.9,
+     "value_per_click": 1.12,
+     "bid": 1.12
+    }
+   ]
+  },
+  "low_stock": {
+   "price": 39.99,
+   "stars_last_6_months": 3.22,
+   "term": "electrolyte drops",
+   "term_type": "category",
+   "margin_before_amazon_fees": 0.65,
+   "product_cost": 14,
+   "amazon_referral_fee": 6,
+   "fulfillment_fee_estimate": 5.2,
+   "profit_per_order": 14.8,
+   "repeat_rate": 0.35,
+   "orders_per_new_customer_in_a_year": 1.54,
+   "value_per_new_customer": 22.75,
+   "days_of_stock": 10,
+   "reorder_lead_days": 21,
+   "stock_multiplier": 0.39,
+   "placements": [
+    {
+     "placement": "Top of search",
+     "conversion_rate_pct": 6.1,
+     "value_per_click": 1.39,
+     "bid": 0.54
+    },
+    {
+     "placement": "Rest of search",
+     "conversion_rate_pct": 4.7,
+     "value_per_click": 1.07,
+     "bid": 0.42
+    },
+    {
+     "placement": "Product pages",
+     "conversion_rate_pct": 3.3,
+     "value_per_click": 0.75,
+     "bid": 0.29
+    }
+   ]
+  },
+  "lifetime_stars": 4.4
+ }
+]
