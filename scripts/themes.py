@@ -48,7 +48,7 @@ def norm(t: str) -> str:
     return re.sub(r"\s+", " ", t).strip().lower()
 
 
-def check(rep: dict, reviews: list[dict], allowed: set[float]) -> list[str]:
+def check(rep: dict, reviews: list[dict], allowed: set[float], facts_dollars: dict) -> list[str]:
     by_id = {r["id"]: r for r in reviews}
     seen, probs = set(), []
     for th in rep["themes"]:
@@ -69,8 +69,10 @@ def check(rep: dict, reviews: list[dict], allowed: set[float]) -> list[str]:
     probs += style_problems(rep["note"])
     if re.search(r"\b(most|many|majority)\b", rep["note"], re.I):
         probs.append("uses most, many or majority instead of a count")
-    if re.search(r"(?<![$\d.])\d+\.\d{2}\b", rep["note"]):
-        probs.append("dollar amount without a $ sign")
+    for k in ("price", "top_of_search_bid_from", "top_of_search_bid_to"):
+        v = f"{facts_dollars[k]:.2f}"
+        if re.search(r"(?<![$\d.])" + re.escape(v), rep["note"]):
+            probs.append(f"{v} written without a $ sign")
     return probs
 
 
@@ -87,14 +89,14 @@ def main(low_path: str, summary_path: str, out_path: str) -> None:
                  "stars_from": r["stars_first"], "stars_to": r["stars_last"], "top_of_search_bid_from": r["top_bid_first"],
                  "top_of_search_bid_to": r["top_bid_last"], "bid_change_pct": r["change_pct"],
                  "written_reviews_in_window": block["all_in_window"], "one_and_two_star_reviews": len(block["low"])}
-        allowed = fmt_allowed(facts)
+        allowed = fmt_allowed(facts) | {abs(float(facts["bid_change_pct"]))}
         user = json.dumps({"facts": facts, "reviews": block["low"]}, indent=1)
         msgs = [{"role": "user", "content": user}]
         for attempt in (1, 2):
             resp = client.messages.create(model=MODEL, max_tokens=4000, system=SYSTEM, tools=[TOOL],
                                           tool_choice={"type": "auto"}, messages=msgs)
             rep = next((c.input for c in resp.content if c.type == "tool_use"), {"themes": [], "note": ""})
-            probs = check(rep, block["low"], allowed) if rep["themes"] else ["did not call the report tool"]
+            probs = check(rep, block["low"], allowed, facts) if rep["themes"] else ["did not call the report tool"]
             if not probs:
                 break
             msgs = [{"role": "user", "content": user + f"\n\nA first answer broke the rules ({'; '.join(probs)}). Answer again."}]

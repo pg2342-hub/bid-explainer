@@ -62,6 +62,7 @@ def fmt_allowed(ctx: dict) -> set[float]:
                 walk(v)
         elif isinstance(x, str) and re.fullmatch(r"\d{4}-\d{2}", x):
             vals.add(float(x[:4]))
+            vals.add(float(x[5:]))
 
     walk(ctx)
     vals.update({3.0})  # the "3 days left" rule in the instructions
