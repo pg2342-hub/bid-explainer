@@ -15,7 +15,7 @@
   },
   "tries": 2,
   "problems": [
-   "number not in the JSON: 8"
+   "number not in the JSON: 1"
   ],
   "note": null,
   "themes": []
@@ -36,14 +36,12 @@
   },
   "tries": 2,
   "problems": [],
-  "note": "The star rating fell from 4.13 to 3.22 over the year, and 24 of the 61 written reviews in that window were low star. Those reviews complain about a stevia sweetness and artificial aftertaste that buyers did not expect, a price that feels too high for a small bottle that seems to have shrunk and been diluted, and no way to return it. Because the lower rating hurts conversion, we cut the top of search bid from $2.19 to $1.39, a 37 percent drop, and raising it again will not pay off until the rating recovers. We recommend the brand state clearly on the listing that the drops are sweetened with stevia and show the current bottle size next to the $39.99 price so buyers know what they are getting.",
+  "note": "Between 2022-06 and 2023-06 the rating for the coconut water electrolyte drops fell from 4.13 to 3.22 stars. Of the 24 low star reviews, 10 of the 24 say the drops taste too sweet or artificial because of stevia, and 6 of the 24 say the price is too high for what you get. The weaker rating means each click converts less often, so our top of search bid moved from $2.19 to $1.39, a change of -37%. We recommend the brand clearly state that the drops are sweetened with stevia in the title and description so buyers expecting unsweetened coconut flavor are not caught off guard.",
   "themes": [
    {
-    "theme": "Stevia sweet, artificial taste",
+    "theme": "Too sweet or artificial from stevia",
     "review_ids": [
-     "electrolyte-drops-1",
      "electrolyte-drops-2",
-     "electrolyte-drops-4",
      "electrolyte-drops-5",
      "electrolyte-drops-8",
      "electrolyte-drops-9",
@@ -51,17 +49,28 @@
      "electrolyte-drops-13",
      "electrolyte-drops-14",
      "electrolyte-drops-15",
-     "electrolyte-drops-22",
      "electrolyte-drops-23",
      "electrolyte-drops-24"
     ],
-    "quote": "If you're into stevia overpowering any flavor and leaving a horrible taste in your mouth",
-    "quote_review_id": "electrolyte-drops-23",
-    "count": 13,
-    "quote_month": "2022-08"
+    "quote": "All I taste is stevia...not even a hint of coconut.",
+    "quote_review_id": "electrolyte-drops-5",
+    "count": 10,
+    "quote_month": "2022-10"
    },
    {
-    "theme": "Too expensive for a weak little bottle",
+    "theme": "Made people feel sick",
+    "review_ids": [
+     "electrolyte-drops-1",
+     "electrolyte-drops-4",
+     "electrolyte-drops-22"
+    ],
+    "quote": "this tasted artificial and made me nauseous afterwards",
+    "quote_review_id": "electrolyte-drops-22",
+    "count": 3,
+    "quote_month": "2023-02"
+   },
+   {
+    "theme": "Too expensive for what you get",
     "review_ids": [
      "electrolyte-drops-3",
      "electrolyte-drops-6",
@@ -76,7 +85,7 @@
     "quote_month": "2022-11"
    },
    {
-    "theme": "Bottle shrank and formula diluted",
+    "theme": "Bottle got smaller or diluted",
     "review_ids": [
      "electrolyte-drops-16",
      "electrolyte-drops-18",
@@ -86,17 +95,6 @@
     "quote_review_id": "electrolyte-drops-16",
     "count": 3,
     "quote_month": "2023-01"
-   },
-   {
-    "theme": "Arrived moldy or missing parts",
-    "review_ids": [
-     "electrolyte-drops-19",
-     "electrolyte-drops-20"
-    ],
-    "quote": "This item came sealed but the when opened it was cloudy, clumpy, and moldy.",
-    "quote_review_id": "electrolyte-drops-19",
-    "count": 2,
-    "quote_month": "2023-04"
    }
   ]
  }
