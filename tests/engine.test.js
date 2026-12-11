@@ -31,3 +31,13 @@ test("lower recent rating lowers the bid; losing products bid zero", () => {
   assert.ok(B.explain({ ...base, stars: 3.5 }).rows[0].bid < B.explain(base).rows[0].bid);
   assert.strictEqual(B.explain({ ...base, price: 7, margin: 0.2 }).rows[0].bid, 0);
 });
+test("bids under Amazon's $0.02 minimum pause; referral fee has a $0.30 floor", () => {
+  const r = B.explain({ ...base, price: 7.19, margin: 0.6, repeat: 0.5, daysCover: 4 });
+  assert.ok(r.rows.some((x) => x.paused && x.bid === 0));
+  assert.strictEqual(B.referralFee(2), 0.3);
+});
+test("Campaign Manager view: base is rest of search, top of search is a percent increase", () => {
+  const r = B.explain(base);
+  assert.strictEqual(r.base, r.rows[1].bid);
+  assert.strictEqual(r.topAdj, Math.round((r.rows[0].bid / r.rows[1].bid - 1) * 100));
+});

@@ -1,4 +1,4 @@
-name: Write Ask why answers
+name: Write Ask why answers and review themes
 on: workflow_dispatch
 permissions:
   contents: write
@@ -16,9 +16,12 @@ jobs:
       - run: python3 scripts/ask.py data/ask_context.json docs/answers.json
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: python3 scripts/themes.py data/low_reviews.json docs/summary.json docs/themes.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: |
           git config user.name "Pranav Gudise"
           git config user.email "273664482+pg2342-hub@users.noreply.github.com"
-          git add docs/answers.json data/ask_context.json
+          git add docs/answers.json docs/themes.json data/ask_context.json
           git commit -m "Write Ask why answers" || echo "no change"
           git push

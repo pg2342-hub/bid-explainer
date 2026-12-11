@@ -1,6 +1,6 @@
 {
  "source": "Amazon Reviews 2023, Health and Personal Care (McAuley Lab)",
- "first": "2021-07",
+ "first": "2022-01",
  "last": "2023-06",
  "min_reviews": 15,
  "products": [
@@ -33,48 +33,6 @@
    "lifetime_stars": 4.7,
    "lifetime_reviews": 7715,
    "series": [
-    {
-     "month": "2021-07",
-     "reviews": 17,
-     "stars": 4.79,
-     "window_reviews": 103,
-     "window_months": 6
-    },
-    {
-     "month": "2021-08",
-     "reviews": 13,
-     "stars": 4.71,
-     "window_reviews": 100,
-     "window_months": 6
-    },
-    {
-     "month": "2021-09",
-     "reviews": 11,
-     "stars": 4.68,
-     "window_reviews": 87,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 11,
-     "stars": 4.63,
-     "window_reviews": 82,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 12,
-     "stars": 4.61,
-     "window_reviews": 74,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 6,
-     "stars": 4.57,
-     "window_reviews": 70,
-     "window_months": 6
-    },
     {
      "month": "2022-01",
      "reviews": 9,
@@ -233,48 +191,6 @@
    "lifetime_reviews": 3858,
    "series": [
     {
-     "month": "2021-07",
-     "reviews": 17,
-     "stars": 4.33,
-     "window_reviews": 69,
-     "window_months": 6
-    },
-    {
-     "month": "2021-08",
-     "reviews": 19,
-     "stars": 4.25,
-     "window_reviews": 73,
-     "window_months": 6
-    },
-    {
-     "month": "2021-09",
-     "reviews": 9,
-     "stars": 4.2,
-     "window_reviews": 70,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 12,
-     "stars": 4.18,
-     "window_reviews": 78,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 6,
-     "stars": 4.3,
-     "window_reviews": 74,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 7,
-     "stars": 4.47,
-     "window_reviews": 70,
-     "window_months": 6
-    },
-    {
      "month": "2022-01",
      "reviews": 9,
      "stars": 4.42,
@@ -431,48 +347,6 @@
    "lifetime_stars": 4.3,
    "lifetime_reviews": 1334,
    "series": [
-    {
-     "month": "2021-07",
-     "reviews": 49,
-     "stars": 3.89,
-     "window_reviews": 206,
-     "window_months": 6
-    },
-    {
-     "month": "2021-08",
-     "reviews": 65,
-     "stars": 3.83,
-     "window_reviews": 253,
-     "window_months": 6
-    },
-    {
-     "month": "2021-09",
-     "reviews": 40,
-     "stars": 3.83,
-     "window_reviews": 273,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 38,
-     "stars": 3.81,
-     "window_reviews": 284,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 37,
-     "stars": 3.78,
-     "window_reviews": 280,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 8,
-     "stars": 3.69,
-     "window_reviews": 237,
-     "window_months": 6
-    },
     {
      "month": "2022-01",
      "reviews": 16,
@@ -631,48 +505,6 @@
    "lifetime_reviews": 1104,
    "series": [
     {
-     "month": "2021-07",
-     "reviews": 3,
-     "stars": 4.75,
-     "window_reviews": 4,
-     "window_months": 60
-    },
-    {
-     "month": "2021-08",
-     "reviews": 9,
-     "stars": 4.23,
-     "window_reviews": 13,
-     "window_months": 60
-    },
-    {
-     "month": "2021-09",
-     "reviews": 7,
-     "stars": 4.25,
-     "window_reviews": 20,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 4,
-     "stars": 4.38,
-     "window_reviews": 24,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 2,
-     "stars": 4.42,
-     "window_reviews": 26,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 7,
-     "stars": 4.38,
-     "window_reviews": 32,
-     "window_months": 6
-    },
-    {
      "month": "2022-01",
      "reviews": 11,
      "stars": 4.5,
@@ -830,48 +662,6 @@
    "lifetime_reviews": 4878,
    "series": [
     {
-     "month": "2021-07",
-     "reviews": 10,
-     "stars": 3.58,
-     "window_reviews": 38,
-     "window_months": 6
-    },
-    {
-     "month": "2021-08",
-     "reviews": 16,
-     "stars": 3.67,
-     "window_reviews": 48,
-     "window_months": 6
-    },
-    {
-     "month": "2021-09",
-     "reviews": 8,
-     "stars": 3.81,
-     "window_reviews": 52,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 12,
-     "stars": 3.55,
-     "window_reviews": 56,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 13,
-     "stars": 3.43,
-     "window_reviews": 61,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 11,
-     "stars": 3.61,
-     "window_reviews": 70,
-     "window_months": 6
-    },
-    {
      "month": "2022-01",
      "reviews": 4,
      "stars": 3.72,
@@ -1028,48 +818,6 @@
    "lifetime_stars": 4.4,
    "lifetime_reviews": 2165,
    "series": [
-    {
-     "month": "2021-07",
-     "reviews": 6,
-     "stars": 4.0,
-     "window_reviews": 40,
-     "window_months": 6
-    },
-    {
-     "month": "2021-08",
-     "reviews": 7,
-     "stars": 3.88,
-     "window_reviews": 43,
-     "window_months": 6
-    },
-    {
-     "month": "2021-09",
-     "reviews": 4,
-     "stars": 3.82,
-     "window_reviews": 44,
-     "window_months": 6
-    },
-    {
-     "month": "2021-10",
-     "reviews": 6,
-     "stars": 3.62,
-     "window_reviews": 42,
-     "window_months": 6
-    },
-    {
-     "month": "2021-11",
-     "reviews": 4,
-     "stars": 3.5,
-     "window_reviews": 40,
-     "window_months": 6
-    },
-    {
-     "month": "2021-12",
-     "reviews": 4,
-     "stars": 3.58,
-     "window_reviews": 31,
-     "window_months": 6
-    },
     {
      "month": "2022-01",
      "reviews": 6,

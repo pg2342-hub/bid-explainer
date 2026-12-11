@@ -2,9 +2,10 @@
 
     python3 scripts/prep.py meta_Health_and_Personal_Care.jsonl.gz Health_and_Personal_Care.jsonl.gz docs/data.json
 
-For each product in data/products.json it keeps the real list price, the lifetime star rating and
-review count, and, for every month from FIRST to LAST, the number of reviews and the average
-rating of the reviews written in the trailing six months (widened until it holds MIN_REVIEWS).
+For each product in data/products.json it keeps the list price (a 2023 snapshot), the lifetime star
+rating and rating count, and, for every month from FIRST to LAST, the number of written reviews and the
+average rating of the written reviews from the trailing six months (widened, up to MAX_WINDOW months,
+until it holds MIN_REVIEWS; a month that still falls short stops the build).
 """
 from __future__ import annotations
 
@@ -15,7 +16,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-FIRST, LAST = "2021-07", "2023-06"
+FIRST, LAST = "2022-01", "2023-06"
+MAX_WINDOW = 12
 MIN_REVIEWS = 15
 
 
@@ -40,7 +42,7 @@ def trailing(by_month: dict[str, list[float]], month: str, window: int = 6, min_
     while True:
         lo = months("2000-01", month)[-w]  # calendar months, not just months with reviews
         vals = [r for m, rs in by_month.items() if lo <= m <= month for r in rs]
-        if len(vals) >= min_n or w >= 60:
+        if len(vals) >= min_n or w >= MAX_WINDOW:
             return (sum(vals) / len(vals) if vals else None), len(vals), w
         w += 1
 
@@ -66,6 +68,8 @@ def build(meta_path: str, reviews_path: str, products: list[dict]) -> dict:
         series = []
         for mo in span:
             avg, n, w = trailing(revs[p["asin"]], mo)
+            if n < MIN_REVIEWS:
+                raise SystemExit(f'{p["id"]} {mo}: only {n} reviews in {w} months')
             series.append({"month": mo, "reviews": len(revs[p["asin"]].get(mo, [])),
                            "stars": round(avg, 2), "window_reviews": n, "window_months": w})
         out.append({**p, "price": float(m["price"]), "lifetime_stars": m["average_rating"],

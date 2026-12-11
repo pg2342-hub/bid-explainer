@@ -13,13 +13,14 @@ function bidAt(p, i, over = {}) {
 }
 const rows = D.products.map((p) => {
   const n = p.series.length - 1;
-  const a = bidAt(p, 0), b = bidAt(p, n);
+  const k = n - 12; // twelve months earlier
+  const a = bidAt(p, k), b = bidAt(p, n);
   const noRepeat = bidAt(p, n, { repeat: 0 });
   return {
     id: p.id, name: p.name, price: p.price, lifetime_stars: p.lifetime_stars,
-    stars_first: p.series[0].stars, stars_last: p.series[n].stars, month_first: p.series[0].month, month_last: p.series[n].month,
+    stars_first: p.series[k].stars, stars_last: p.series[n].stars, month_first: p.series[k].month, month_last: p.series[n].month,
     top_bid_first: a.rows[0].bid, top_bid_last: b.rows[0].bid,
-    change_pct: Math.round((b.rows[0].bid / a.rows[0].bid - 1) * 100),
+    change_pct: Math.round((b.rows[0].rawBid / a.rows[0].rawBid - 1) * 100),
     profit_per_order: +b.contribution.toFixed(2), top_bid_without_repeats: noRepeat.rows[0].bid,
   };
 });

@@ -9,12 +9,12 @@
    "stars_last_6_months": 4.59,
    "term": "liquid fish oil",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.33,
    "amazon_referral_fee": 3.57,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.8,
-   "repeat_rate": 0.45,
+   "chance_each_order_is_followed_by_another_pct": 45,
    "orders_per_new_customer_in_a_year": 1.81,
    "value_per_new_customer": 14.13,
    "days_of_stock": 45,
@@ -22,37 +22,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 11.4,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 11.4,
      "value_per_click": 1.61,
      "bid": 1.61
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 8.8,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 8.8,
      "value_per_click": 1.24,
      "bid": 1.24
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 6.1,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 6.1,
      "value_per_click": 0.87,
      "bid": 0.87
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.24,
+    "top_of_search_increase_pct": 30
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 23.8,
-   "stars_last_6_months": 4.79,
+   "stars_last_6_months": 4.52,
    "term": "liquid fish oil",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.33,
    "amazon_referral_fee": 3.57,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.8,
-   "repeat_rate": 0.45,
+   "chance_each_order_is_followed_by_another_pct": 45,
    "orders_per_new_customer_in_a_year": 1.81,
    "value_per_new_customer": 14.13,
    "days_of_stock": 45,
@@ -60,36 +64,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 12.2,
-     "value_per_click": 1.72,
-     "bid": 1.72
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 11.1,
+     "value_per_click": 1.57,
+     "bid": 1.57
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 9.4,
-     "value_per_click": 1.32,
-     "bid": 1.32
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 8.6,
+     "value_per_click": 1.21,
+     "bid": 1.21
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 6.6,
-     "value_per_click": 0.93,
-     "bid": 0.93
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 6,
+     "value_per_click": 0.85,
+     "bid": 0.85
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.21,
+    "top_of_search_increase_pct": 30
+   }
   },
   "low_stock": {
    "price": 23.8,
    "stars_last_6_months": 4.59,
    "term": "liquid fish oil",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.33,
    "amazon_referral_fee": 3.57,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.8,
-   "repeat_rate": 0.45,
+   "chance_each_order_is_followed_by_another_pct": 45,
    "orders_per_new_customer_in_a_year": 1.81,
    "value_per_new_customer": 14.13,
    "days_of_stock": 10,
@@ -97,24 +105,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 11.4,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 11.4,
      "value_per_click": 1.61,
      "bid": 0.63
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 8.8,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 8.8,
      "value_per_click": 1.24,
      "bid": 0.48
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 6.1,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 6.1,
      "value_per_click": 0.87,
      "bid": 0.34
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.48,
+    "top_of_search_increase_pct": 31
+   }
   },
   "lifetime_stars": 4.7
  },
@@ -128,12 +140,12 @@
    "stars_last_6_months": 4.16,
    "term": "magnesium lotion",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.03,
    "amazon_referral_fee": 3.44,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.38,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 11.34,
    "days_of_stock": 45,
@@ -141,37 +153,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 9.7,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 9.7,
      "value_per_click": 1.1,
      "bid": 1.1
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 7.5,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 7.5,
      "value_per_click": 0.85,
      "bid": 0.85
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 5.2,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 5.2,
      "value_per_click": 0.59,
      "bid": 0.59
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.85,
+    "top_of_search_increase_pct": 29
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 22.95,
-   "stars_last_6_months": 4.33,
+   "stars_last_6_months": 4.13,
    "term": "magnesium lotion",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.03,
    "amazon_referral_fee": 3.44,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.38,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 11.34,
    "days_of_stock": 45,
@@ -179,36 +195,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 10.4,
-     "value_per_click": 1.18,
-     "bid": 1.18
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 9.6,
+     "value_per_click": 1.09,
+     "bid": 1.09
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 8,
-     "value_per_click": 0.91,
-     "bid": 0.91
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 7.4,
+     "value_per_click": 0.84,
+     "bid": 0.84
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 5.6,
-     "value_per_click": 0.63,
-     "bid": 0.63
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 5.2,
+     "value_per_click": 0.59,
+     "bid": 0.59
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.84,
+    "top_of_search_increase_pct": 30
+   }
   },
   "low_stock": {
    "price": 22.95,
    "stars_last_6_months": 4.16,
    "term": "magnesium lotion",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 8.03,
    "amazon_referral_fee": 3.44,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 7.38,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 11.34,
    "days_of_stock": 10,
@@ -216,24 +236,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 9.7,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 9.7,
      "value_per_click": 1.1,
      "bid": 0.43
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 7.5,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 7.5,
      "value_per_click": 0.85,
      "bid": 0.33
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 5.2,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 5.2,
      "value_per_click": 0.59,
      "bid": 0.23
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.33,
+    "top_of_search_increase_pct": 30
+   }
   },
   "lifetime_stars": 4.5
  },
@@ -247,12 +271,12 @@
    "stars_last_6_months": 3.87,
    "term": "seat cushion for back pain",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 26.55,
    "amazon_referral_fee": 8.85,
    "fulfillment_fee_estimate": 6.4,
    "profit_per_order": 17.2,
-   "repeat_rate": 0,
+   "chance_each_order_is_followed_by_another_pct": 0,
    "orders_per_new_customer_in_a_year": 1,
    "value_per_new_customer": 17.2,
    "days_of_stock": 45,
@@ -260,37 +284,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 8.6,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 8.6,
      "value_per_click": 1.48,
      "bid": 1.48
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 6.6,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 6.6,
      "value_per_click": 1.14,
      "bid": 1.14
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4.6,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4.6,
      "value_per_click": 0.8,
      "bid": 0.8
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.14,
+    "top_of_search_increase_pct": 30
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 59,
-   "stars_last_6_months": 3.89,
+   "stars_last_6_months": 4.16,
    "term": "seat cushion for back pain",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 26.55,
    "amazon_referral_fee": 8.85,
    "fulfillment_fee_estimate": 6.4,
    "profit_per_order": 17.2,
-   "repeat_rate": 0,
+   "chance_each_order_is_followed_by_another_pct": 0,
    "orders_per_new_customer_in_a_year": 1,
    "value_per_new_customer": 17.2,
    "days_of_stock": 45,
@@ -298,36 +326,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 8.7,
-     "value_per_click": 1.49,
-     "bid": 1.49
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 9.7,
+     "value_per_click": 1.67,
+     "bid": 1.67
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 6.7,
-     "value_per_click": 1.15,
-     "bid": 1.15
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 7.5,
+     "value_per_click": 1.29,
+     "bid": 1.29
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4.7,
-     "value_per_click": 0.8,
-     "bid": 0.8
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 5.2,
+     "value_per_click": 0.9,
+     "bid": 0.9
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.29,
+    "top_of_search_increase_pct": 29
+   }
   },
   "low_stock": {
    "price": 59,
    "stars_last_6_months": 3.87,
    "term": "seat cushion for back pain",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 26.55,
    "amazon_referral_fee": 8.85,
    "fulfillment_fee_estimate": 6.4,
    "profit_per_order": 17.2,
-   "repeat_rate": 0,
+   "chance_each_order_is_followed_by_another_pct": 0,
    "orders_per_new_customer_in_a_year": 1,
    "value_per_new_customer": 17.2,
    "days_of_stock": 10,
@@ -335,24 +367,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 8.6,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 8.6,
      "value_per_click": 1.48,
      "bid": 0.58
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 6.6,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 6.6,
      "value_per_click": 1.14,
      "bid": 0.44
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4.6,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4.6,
      "value_per_click": 0.8,
      "bid": 0.31
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.44,
+    "top_of_search_increase_pct": 32
+   }
   },
   "lifetime_stars": 4.3
  },
@@ -366,12 +402,12 @@
    "stars_last_6_months": 3.58,
    "term": "electric foot file",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 7.65,
    "amazon_referral_fee": 2.55,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 2.7,
-   "repeat_rate": 0.05,
+   "chance_each_order_is_followed_by_another_pct": 5,
    "orders_per_new_customer_in_a_year": 1.05,
    "value_per_new_customer": 2.84,
    "days_of_stock": 45,
@@ -379,37 +415,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 7.5,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 7.5,
      "value_per_click": 0.21,
      "bid": 0.21
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 5.8,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 5.8,
      "value_per_click": 0.16,
      "bid": 0.16
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4,
      "value_per_click": 0.11,
      "bid": 0.11
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.16,
+    "top_of_search_increase_pct": 31
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 16.99,
-   "stars_last_6_months": 4.75,
+   "stars_last_6_months": 4.71,
    "term": "electric foot file",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 7.65,
    "amazon_referral_fee": 2.55,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 2.7,
-   "repeat_rate": 0.05,
+   "chance_each_order_is_followed_by_another_pct": 5,
    "orders_per_new_customer_in_a_year": 1.05,
    "value_per_new_customer": 2.84,
    "days_of_stock": 45,
@@ -417,36 +457,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 12,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 11.9,
      "value_per_click": 0.34,
      "bid": 0.34
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 9.2,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 9.1,
      "value_per_click": 0.26,
      "bid": 0.26
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 6.5,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 6.4,
      "value_per_click": 0.18,
      "bid": 0.18
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.26,
+    "top_of_search_increase_pct": 31
+   }
   },
   "low_stock": {
    "price": 16.99,
    "stars_last_6_months": 3.58,
    "term": "electric foot file",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.55,
+   "margin_before_amazon_fees_pct": 55,
    "product_cost": 7.65,
    "amazon_referral_fee": 2.55,
    "fulfillment_fee_estimate": 4.1,
    "profit_per_order": 2.7,
-   "repeat_rate": 0.05,
+   "chance_each_order_is_followed_by_another_pct": 5,
    "orders_per_new_customer_in_a_year": 1.05,
    "value_per_new_customer": 2.84,
    "days_of_stock": 10,
@@ -454,24 +498,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 7.5,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 7.5,
      "value_per_click": 0.21,
      "bid": 0.08
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 5.8,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 5.8,
      "value_per_click": 0.16,
      "bid": 0.06
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4,
      "value_per_click": 0.11,
      "bid": 0.04
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.06,
+    "top_of_search_increase_pct": 33
+   }
   },
   "lifetime_stars": 4.4
  },
@@ -485,12 +533,12 @@
    "stars_last_6_months": 3.55,
    "term": "organic panty liners",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.6,
+   "margin_before_amazon_fees_pct": 60,
    "product_cost": 2.88,
    "amazon_referral_fee": 0.58,
    "fulfillment_fee_estimate": 3.3,
    "profit_per_order": 0.44,
-   "repeat_rate": 0.5,
+   "chance_each_order_is_followed_by_another_pct": 50,
    "orders_per_new_customer_in_a_year": 1.98,
    "value_per_new_customer": 0.87,
    "days_of_stock": 45,
@@ -498,37 +546,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 7.4,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 7.4,
      "value_per_click": 0.06,
      "bid": 0.06
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 5.7,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 5.7,
      "value_per_click": 0.05,
      "bid": 0.05
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4,
      "value_per_click": 0.03,
      "bid": 0.03
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.05,
+    "top_of_search_increase_pct": 20
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 7.19,
-   "stars_last_6_months": 3.58,
+   "stars_last_6_months": 3.71,
    "term": "organic panty liners",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.6,
+   "margin_before_amazon_fees_pct": 60,
    "product_cost": 2.88,
    "amazon_referral_fee": 0.58,
    "fulfillment_fee_estimate": 3.3,
    "profit_per_order": 0.44,
-   "repeat_rate": 0.5,
+   "chance_each_order_is_followed_by_another_pct": 50,
    "orders_per_new_customer_in_a_year": 1.98,
    "value_per_new_customer": 0.87,
    "days_of_stock": 45,
@@ -536,36 +588,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 7.5,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 8,
      "value_per_click": 0.07,
      "bid": 0.07
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 5.8,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 6.1,
      "value_per_click": 0.05,
      "bid": 0.05
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4.3,
      "value_per_click": 0.04,
      "bid": 0.04
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.05,
+    "top_of_search_increase_pct": 40
+   }
   },
   "low_stock": {
    "price": 7.19,
    "stars_last_6_months": 3.55,
    "term": "organic panty liners",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.6,
+   "margin_before_amazon_fees_pct": 60,
    "product_cost": 2.88,
    "amazon_referral_fee": 0.58,
    "fulfillment_fee_estimate": 3.3,
    "profit_per_order": 0.44,
-   "repeat_rate": 0.5,
+   "chance_each_order_is_followed_by_another_pct": 50,
    "orders_per_new_customer_in_a_year": 1.98,
    "value_per_new_customer": 0.87,
    "days_of_stock": 10,
@@ -573,24 +629,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 7.4,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 7.4,
      "value_per_click": 0.06,
      "bid": 0.02
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 5.7,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 5.7,
      "value_per_click": 0.05,
      "bid": 0.02
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 4,
      "value_per_click": 0.03,
-     "bid": 0.01
+     "bid": "pause (under Amazon's $0.02 minimum)"
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.02,
+    "top_of_search_increase_pct": 0
+   }
   },
   "lifetime_stars": 4.6
  },
@@ -604,12 +664,12 @@
    "stars_last_6_months": 3.22,
    "term": "electrolyte drops",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 14,
    "amazon_referral_fee": 6,
    "fulfillment_fee_estimate": 5.2,
    "profit_per_order": 14.8,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 22.75,
    "days_of_stock": 45,
@@ -617,37 +677,41 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 6.1,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 6.1,
      "value_per_click": 1.39,
      "bid": 1.39
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 4.7,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 4.7,
      "value_per_click": 1.07,
      "bid": 1.07
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 3.3,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 3.3,
      "value_per_click": 0.75,
      "bid": 0.75
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.07,
+    "top_of_search_increase_pct": 30
+   }
   },
   "earlier": {
-   "month": "2021-07",
+   "month": "2022-06",
    "price": 39.99,
-   "stars_last_6_months": 4,
+   "stars_last_6_months": 4.13,
    "term": "electrolyte drops",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 14,
    "amazon_referral_fee": 6,
    "fulfillment_fee_estimate": 5.2,
    "profit_per_order": 14.8,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 22.75,
    "days_of_stock": 45,
@@ -655,36 +719,40 @@
    "stock_multiplier": 1,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 9.1,
-     "value_per_click": 2.07,
-     "bid": 2.07
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 9.6,
+     "value_per_click": 2.19,
+     "bid": 2.19
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 7,
-     "value_per_click": 1.6,
-     "bid": 1.6
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 7.4,
+     "value_per_click": 1.68,
+     "bid": 1.68
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 4.9,
-     "value_per_click": 1.12,
-     "bid": 1.12
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 5.2,
+     "value_per_click": 1.18,
+     "bid": 1.18
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 1.68,
+    "top_of_search_increase_pct": 30
+   }
   },
   "low_stock": {
    "price": 39.99,
    "stars_last_6_months": 3.22,
    "term": "electrolyte drops",
    "term_type": "category",
-   "margin_before_amazon_fees": 0.65,
+   "margin_before_amazon_fees_pct": 65,
    "product_cost": 14,
    "amazon_referral_fee": 6,
    "fulfillment_fee_estimate": 5.2,
    "profit_per_order": 14.8,
-   "repeat_rate": 0.35,
+   "chance_each_order_is_followed_by_another_pct": 35,
    "orders_per_new_customer_in_a_year": 1.54,
    "value_per_new_customer": 22.75,
    "days_of_stock": 10,
@@ -692,24 +760,28 @@
    "stock_multiplier": 0.39,
    "placements": [
     {
-     "placement": "Top of search",
-     "conversion_rate_pct": 6.1,
+     "placement": "top of search",
+     "expected_conversion_rate_pct": 6.1,
      "value_per_click": 1.39,
      "bid": 0.54
     },
     {
-     "placement": "Rest of search",
-     "conversion_rate_pct": 4.7,
+     "placement": "rest of search",
+     "expected_conversion_rate_pct": 4.7,
      "value_per_click": 1.07,
      "bid": 0.42
     },
     {
-     "placement": "Product pages",
-     "conversion_rate_pct": 3.3,
+     "placement": "product pages",
+     "expected_conversion_rate_pct": 3.3,
      "value_per_click": 0.75,
      "bid": 0.29
     }
-   ]
+   ],
+   "campaign_manager": {
+    "base_bid": 0.42,
+    "top_of_search_increase_pct": 29
+   }
   },
   "lifetime_stars": 4.4
  }
