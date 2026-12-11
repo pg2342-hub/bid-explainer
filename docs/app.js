@@ -158,7 +158,7 @@
     $("reviewsBody").innerHTML = th.length ? th.map(([pid, v]) => {
       const f = v.facts;
       return `<div class="rv"><h3>${f.product}</h3><p class="rvsub">${f.one_and_two_star_reviews} of ${f.written_reviews_in_window} written reviews from ${mname(f.from_month)} to ${mname(f.to_month)} gave 1 or 2 stars.</p>
-        <ul class="themes">${v.themes.map((x) => `<li><b>${x.count}</b><span>${x.theme}<q>${x.quote.replace(/^"|"$/g, "")}</q></span></li>`).join("")}</ul>
+        <ul class="themes">${[...v.themes].sort((a, b) => b.count - a.count).map((x) => `<li><b>${x.count}</b><span>${x.theme}<q>${x.quote.replace(/^"|"$/g, "")}</q></span></li>`).join("")}</ul>
         <div class="memo"><span>Note to the brand, drafted by Claude</span><p>${v.note}</p></div></div>`;
     }).join("") : `<p class="note">Not run yet.</p>`;
   }
