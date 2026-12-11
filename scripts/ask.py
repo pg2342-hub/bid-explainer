@@ -77,6 +77,8 @@ def check_numbers(text: str, allowed: set[float]) -> list[str]:
 
 def style_problems(text: str) -> list[str]:
     out = []
+    if not text.rstrip().endswith((".", "?")):
+        out.append("does not end with a full sentence")
     if ":" in text:
         out.append("contains a colon")
     if "—" in text or "–" in text or " - " in text:
@@ -104,7 +106,7 @@ def month_name(ym: str) -> str:
 
 def run_batch(client, items):
     reqs = [{"custom_id": cid, "params": {
-        "model": MODEL, "max_tokens": 400,
+        "model": MODEL, "max_tokens": 2000,
         "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
         "messages": [{"role": "user", "content": user}]}} for cid, user in items]
     b = client.messages.batches.create(requests=reqs)
@@ -115,26 +117,36 @@ def run_batch(client, items):
         time.sleep(15)
     out = {}
     for r in client.messages.batches.results(b.id):
-        if r.result.type == "succeeded":
+        if r.result.type == "succeeded" and r.result.message.stop_reason == "end_turn":
             out[r.custom_id] = "".join(c.text for c in r.result.message.content if c.type == "text").strip()
     return out
 
 
 def main(ctx_path: str, out_path: str) -> None:
     import anthropic
+    import os
 
     client = anthropic.Anthropic()
     prods = json.load(open(ctx_path))
+    prior = json.load(open(out_path)).get("answers", {}) if os.path.exists(out_path) else {}
     jobs = {}
     for p in prods:
         for qkey, q in QUESTIONS:
             question, ctx = prompt_for(p, qkey, q)
             cid = f"{p['id']}__{qkey}"
             jobs[cid] = (question, ctx, fmt_allowed(ctx))
+    kept = {}
+    for cid, (q, ctx, allowed) in list(jobs.items()):
+        a = prior.get(cid, {}).get("answer", "")
+        if a and prior[cid].get("question") == q and not check_numbers(a, allowed) and not style_problems(a):
+            kept[cid] = prior[cid]  # still valid: no new call
     user = {cid: f"Numbers:\n{json.dumps(ctx, indent=1)}\n\nQuestion from the brand: {q}" for cid, (q, ctx, _) in jobs.items()}
-    answers = run_batch(client, list(user.items()))
-    kept, failed = {}, {}
+    todo = [(cid, u) for cid, u in user.items() if cid not in kept]
+    answers = run_batch(client, todo) if todo else {}
+    failed = {}
     for cid, (q, ctx, allowed) in jobs.items():
+        if cid in kept:
+            continue
         a = answers.get(cid, "")
         probs = [f"number not in the JSON: {x}" for x in check_numbers(a, allowed)] + style_problems(a)
         if a and not probs:
