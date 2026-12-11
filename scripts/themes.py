@@ -65,6 +65,8 @@ def check(rep: dict, reviews: list[dict], allowed: set[float], facts_dollars: di
             probs.append(f"quote not found word for word: {th['quote']}")
         if len(th["quote"].split()) > 20:
             probs.append("quote over 20 words")
+    # theme sizes are checked against real review ids above, so the note may cite them
+    allowed = allowed | {float(len(th["review_ids"])) for th in rep["themes"]}
     probs += [f"number not in the JSON: {x}" for x in check_numbers(rep["note"], allowed)]
     probs += style_problems(rep["note"])
     if re.search(r"\b(most|many|majority)\b", rep["note"], re.I):
