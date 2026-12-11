@@ -38,7 +38,7 @@ exactly from one of its reviews.
 
 Then write the note the strategist sends the brand's marketing director: what changed (use the numbers given),
 what the reviews say, what it does to the ad bid, and one recommended action that sits with the brand rather
-than with ads. Use only numbers from the JSON you are given, written the same way. 3 or 4 sentences, plain
+than with ads. Always answer by calling the report tool. Use only numbers from the JSON you are given, written the same way. 3 or 4 sentences, plain
 English, no colons, no dashes as punctuation, no exclamation marks, no lists."""
 
 
@@ -87,9 +87,9 @@ def main(low_path: str, summary_path: str, out_path: str) -> None:
         msgs = [{"role": "user", "content": user}]
         for attempt in (1, 2):
             resp = client.messages.create(model=MODEL, max_tokens=4000, system=SYSTEM, tools=[TOOL],
-                                          tool_choice={"type": "tool", "name": "report"}, messages=msgs)
-            rep = next(c.input for c in resp.content if c.type == "tool_use")
-            probs = check(rep, block["low"], allowed)
+                                          tool_choice={"type": "auto"}, messages=msgs)
+            rep = next((c.input for c in resp.content if c.type == "tool_use"), {"themes": [], "note": ""})
+            probs = check(rep, block["low"], allowed) if rep["themes"] else ["did not call the report tool"]
             if not probs:
                 break
             msgs = [{"role": "user", "content": user + f"\n\nA first answer broke the rules ({'; '.join(probs)}). Answer again."}]
