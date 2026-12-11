@@ -38,7 +38,8 @@ exactly from one of its reviews.
 
 Then write the note the strategist sends the brand's marketing director: what changed (use the numbers given),
 what the reviews say, what it does to the ad bid, and one recommended action that sits with the brand rather
-than with ads. Always answer by calling the report tool. Use only numbers from the JSON you are given, written the same way. 3 or 4 sentences, plain
+than with ads. Always answer by calling the report tool. Write dollar amounts with a $ sign. When you say how many reviews
+say something, give the theme's count (for example 11 of the 24); never use words like most, many or majority. Use only numbers from the JSON you are given, written the same way. 3 or 4 sentences, plain
 English, no colons, no dashes as punctuation, no exclamation marks, no lists."""
 
 
@@ -66,6 +67,10 @@ def check(rep: dict, reviews: list[dict], allowed: set[float]) -> list[str]:
             probs.append("quote over 20 words")
     probs += [f"number not in the JSON: {x}" for x in check_numbers(rep["note"], allowed)]
     probs += style_problems(rep["note"])
+    if re.search(r"\b(most|many|majority)\b", rep["note"], re.I):
+        probs.append("uses most, many or majority instead of a count")
+    if re.search(r"(?<![$\d.])\d+\.\d{2}\b", rep["note"]):
+        probs.append("dollar amount without a $ sign")
     return probs
 
 

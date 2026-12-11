@@ -1,0 +1,21 @@
+name: Write review themes
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  themes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install anthropic
+      - run: python3 scripts/themes.py data/low_reviews.json docs/summary.json docs/themes.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add docs/themes.json
+          git commit -m "Write review themes" || echo "no change"
+          git push
