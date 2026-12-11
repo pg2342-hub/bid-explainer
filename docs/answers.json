@@ -11,26 +11,6 @@
    "answer": "Every click is worth the same $14.13 new customer to us, so the only thing that changes the bid is how often a click turns into an order. On \"liquid fish oil,\" shoppers at the top of search convert at 11.4% but on product pages only 6.1%, so a product page click is worth $0.87 versus $1.61 at the top. We bid exactly what each click is worth, which means paying more on product pages would cost more than those clicks earn back.",
    "tries": 1
   },
-  "fish-oil__repeat": {
-   "question": "How do repeat orders change the bid?",
-   "answer": "Repeat orders are the main reason the bid is as high as it is. A single order earns $7.80 in profit, but a new customer places 1.81 orders in a year and those repeats come back without another ad,",
-   "tries": 1
-  },
-  "magnesium-lotion__placements": {
-   "question": "Why do we bid less on product pages than at the top of search?",
-   "answer": "A new customer is worth the same $11.34 to us wherever the ad shows, so the only thing that moves the bid is how often a click turns into an order. On \"magn",
-   "tries": 1
-  },
-  "magnesium-lotion__change": {
-   "question": "Why is the bid different from July 2021?",
-   "answer": "The only thing that changed is your star rating for the last six months, which slipped from 4.33 to 4.16. Price, costs and profit per order are unchanged at $7.38, so",
-   "tries": 1
-  },
-  "magnesium-lotion__stock": {
-   "question": "What happens to the bid when stock runs low?",
-   "answer": "Right now we have 45 days of stock against a 21 day reorder lead time, so the bid is the full value of a click, $1.10 at top of search for \"magnesium lotion.\" If we were down to 10 days, we'd sell out before the reorder lands, so",
-   "tries": 1
-  },
   "seat-cushion__why": {
    "question": "Why is the bid what it is?",
    "answer": "At $59.00 the cushion leaves $17.20 profit per order after the $26.55 product cost, $8.85 referral fee and $6.40 fulfillment fee. Since it's bought once with a 0 repeat rate, a new customer is worth just that $17.20. Multiply by conversion on \"seat cushion for back pain,\" a category term where the 3.87 star rating from the last six months holds conversion at 8.6% top of search, 6.6% rest of search and 4.6% on product pages, and you get bids of $1.48, $1.14 and $0.80. With 45 days of stock against a 21 day reorder lead time there's no stock cut, so those bids stand as they are.",
@@ -46,11 +26,6 @@
    "answer": "For this cushion they don't change it, because it's bought once and a new customer places 1 order in a year. The value of a new customer is just the $17.20 profit on that single order, which is why top of search sits at $1.48, rest of search at $1.14 and product pages at $0.80. If buyers did come back, each repeat order would add its profit to the customer value without any extra ad spend, and every placement bid would rise in step.",
    "tries": 1
   },
-  "seat-cushion__stock": {
-   "question": "What happens to the bid when stock runs low?",
-   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so there's no cut and the top of search bid sits at the full value per click of $",
-   "tries": 1
-  },
   "foot-file__placements": {
    "question": "Why do we bid less on product pages than at the top of search?",
    "answer": "A new customer is worth the same $2.84 to us wherever the click comes from, so the only thing that changes the bid is how often a click turns into an order. Shoppers clicking us at the top of search for \"electric foot file\" convert at 7.5%, while shoppers clicking from a product page convert at only 4%. That makes a top of search click worth $0.21 and a product page click worth $0.11, and we bid exactly what each click is worth.",
@@ -61,40 +36,15 @@
    "answer": "The only thing that changed is your reviews. Stars over the last six months fell from 4.75 to 3.58, so fewer shoppers buy after clicking, and top of search conversion dropped from 12% to 7.5%. Price, costs and stock are identical to July 2021, so each new customer is still worth $2.84. Fewer buyers per click means each click is worth less, and the top of search bid falls from $0.34 to $0.21.",
    "tries": 1
   },
-  "foot-file__repeat": {
-   "question": "How do repeat orders change the bid?",
-   "answer": "For this",
-   "tries": 1
-  },
   "foot-file__stock": {
    "question": "What happens to the bid when stock runs low?",
    "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so nothing is cut and the top of search bid sits at the full click value of $0.21. If you were down to 10 days of stock, you'd run out before the reorder lands, so the stock multiplier drops to 0.39 and the bids fall to $0.08 at top of search, $0.06 on rest of search and $0.04 on product pages. The value of each click hasn't changed, but there's no point paying to win customers you can't ship to, and the cut keeps going until the bid reaches zero at 3 days left.",
    "tries": 1
   },
-  "panty-liners__why": {
-   "question": "Why is the bid what it is?",
-   "answer": "The bid is tiny because each $7.19 order leaves only $0.44 of profit after the $2.88 product cost, the $0.58 referral fee and the $3.30 fulfillment fee. Even with a new customer placing 1.98 orders in a year, that customer is worth just $0.87 to us. Multiply that by the conversion rate on this category term, which is held back by the 3.55 star rating, and you get $0.06 at 7.4% on top of search, $0.05 at 5.7% on rest of search and $0.03 at 4% on product pages. Stock isn",
-   "tries": 1
-  },
-  "panty-liners__change": {
-   "question": "Why is the bid different from July 2021?",
-   "answer": "The economics are identical to July 2021, with the same $7.19 price, the same $0.44 profit per order and the same $0.87 value per new customer, so the only thing that moved is conversion. Stars over the last six months slipped from 3.58 to 3.55, which nudged top of search conversion from 7.5% to 7",
-   "tries": 1
-  },
-  "panty-liners__stock": {
-   "question": "What happens to the bid when stock runs low?",
-   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so there's",
-   "tries": 1
-  },
-  "electrolyte-drops__placements": {
+  "panty-liners__placements": {
    "question": "Why do we bid less on product pages than at the top of search?",
-   "answer": "A new customer is worth the same $22.75 to us no matter where the click happens, so the bid only changes with how often a click turns into an order. Clicks at the top of search convert at 6.1% while clicks on product pages convert at 3.3%, which makes a product page click worth $0.75 versus $1.39 at the top. We bid exact",
-   "tries": 1
-  },
-  "electrolyte-drops__change": {
-   "question": "Why is the bid different from July 2021?",
-   "answer": "The only thing that changed is your review rating, which dropped from 4 stars in the six months before July 2021 to 3.22 now. Lower stars mean fewer shoppers buy after clicking, so top of search conversion fell from 9.1% to 6.1% and the bid there fell from $2.07 to $1.39, with rest of search going from $1.60 to $1.07 and product pages from $1.12 to $0.75. Everything else is identical, including $14.80 profit per order, $22.75 per new customer",
-   "tries": 1
+   "answer": "A new customer is worth only $0.87 to us here, because each order makes $0.44 and a new customer places 1.98 orders a year. Every bid is that $0.87 times the chance a click turns into an order. Shoppers convert at 7.4% at the top of search but only 4% on product pages, so a click there is worth $0.03 instead of $0.06, and we bid exactly that. Paying more on product pages would mean paying more for a click than the customer it brings in is likely to be worth.",
+   "tries": 2
   },
   "electrolyte-drops__repeat": {
    "question": "How do repeat orders change the bid?",
@@ -103,45 +53,104 @@
   },
   "fish-oil__change": {
    "question": "Why is the bid different from July 2021?",
-   "answer": "The only thing that changed is your star rating over the last six months, which slipped from 4.79 to 4.59, and that pulled conversion down at every placement (top of search went from 12.2% to 11.4%). Everything else is identical to July 2021, with the same $23.80 price, $7.80 profit per order and $14.13 value per new customer. With 45 days of stock against a 21 day reorder there's no stock cut either. So each click is simply worth a bit less, which takes the top of search bid from $1.72 to $1.61, rest of search from $1.32 to $1.24 and product pages from $",
-   "tries": 2
+   "answer": "The only thing that changed is the star rating, which fell from 4.79 to 4.59 over the last six months of reviews. Lower stars mean fewer clicks turn into orders, so top of search conversion slipped from 12.2% to 11.4%. Price, fees, profit per order and the $14.13 value of a new customer are all identical, so each click is simply worth less. That takes the top of search bid from $1.72 down to $1.61, with rest of search going from $1.32 to $1.24 and product pages from $0.93 to $0.87.",
+   "tries": 1
+  },
+  "fish-oil__repeat": {
+   "question": "How do repeat orders change the bid?",
+   "answer": "Repeat orders let us bid well above what a single sale would justify, because the ad pays only for the first order. Each order makes $7.80 in profit, and a new customer places 1.81 orders in a year, so we value that customer at $14.13. Conversion is applied to that $14.13, which puts the bid at $1.61 for Top of search, $1.24 for Rest of search and $0.87 for Product pages. If customers reordered less, every one of those bids would come down.",
+   "tries": 1
   },
   "fish-oil__stock": {
    "question": "What happens to the bid when stock runs low?",
-   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so there's no cut and the top of search b",
-   "tries": 2
+   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so the bid is the full value of a click, $1.61 at top of search, $1.24 on rest of search and $0.87 on product pages. If you were down to 10 days of stock, you'd run out before the reorder arrives, so the bid gets a 0.39 stock multiplier and drops to $0.63, $0.48 and $0.34. The value of a click doesn't change, but we stop paying full price to win shoppers we may not be able to ship to, and the cut keeps deepening toward zero as stock gets closer to running out.",
+   "tries": 1
+  },
+  "magnesium-lotion__why": {
+   "question": "Why is the bid what it is?",
+   "answer": "Each order at $22.95 leaves $7.38 after the $8.03 product cost, the $3.44 Amazon referral fee and the $4.10 fulfillment fee. A new customer places 1.54 orders in a year, so winning one is worth $11.34. A click is worth that value times the chance it converts, so Top of search converts at 9.7% for a $1.10 bid, Rest of search at 7.5% for $0.85, and Product pages at 5.2% for $0.59. With 45 days of stock against a 21 day reorder lead time there is no stock cut, so the bids equal the full value of a click, and in the second price auction you will usually pay a bit less.",
+   "tries": 1
+  },
+  "magnesium-lotion__placements": {
+   "question": "Why do we bid less on product pages than at the top of search?",
+   "answer": "Each new customer is worth the same $11.34 to us no matter where the click comes from, so the only thing that changes the bid is how often a click turns into an order. Shoppers clicking us at the top of search for \"magnesium lotion\" convert at 9.7%, while shoppers who find us on someone else's product page convert at only 5.2%. That makes a top of search click worth $1.10 and a product page click worth $0.59, and we bid exactly what each click is worth.",
+   "tries": 1
+  },
+  "magnesium-lotion__change": {
+   "question": "Why is the bid different from July 2021?",
+   "answer": "The only thing that changed is the star rating from the last six months of reviews, which slipped from 4.33 to 4.16, and that lowers how often a click turns into an order. Top of search conversion went from 10.4% to 9.7%, so that bid moved from $1.18 to $1.10, with rest of search going from $0.91 to $0.85 and product pages from $0.63 to $0.59. Price, costs, the $7.38 profit per order, the $11.34 value of a new customer and stock levels are all exactly the same as in July 2021. Getting recent reviews back up is the lever that would lift these bids again.",
+   "tries": 1
   },
   "magnesium-lotion__repeat": {
    "question": "How do repeat orders change the bid?",
-   "answer": "Repeat orders raise the bid because the ad only has to win the first sale, and the reorders that follow come without paying for another click. Each order makes $7.38 in profit, and a new customer places 1.54 orders in a year, so winning one customer is",
-   "tries": 2
+   "answer": "Repeat orders raise the bid because we value a click on everything a new customer buys in a year, not just the first order. With a 0.35 repeat rate a new customer places 1.54 orders, so the $7.38 profit per order becomes $11.34 of value per new customer. That larger number flows into every placement, which is why top of search can carry a $1.10 bid at a 9.7% conversion rate. The repeat orders come back without any ad spend, so paying more to win the first order is worth it.",
+   "tries": 1
   },
-  "panty-liners__placements": {
+  "magnesium-lotion__stock": {
+   "question": "What happens to the bid when stock runs low?",
+   "answer": "Right now we have 45 days of stock against a 21 day reorder lead time, so the bid equals the full value of a click, which is $1.10 at top of search, $0.85 on rest of search and $0.59 on product pages. If stock dropped to 10 days, we'd sell out before the reorder arrives, so the bid gets multiplied by 0.39 and falls to $0.43, $0.33 and $0.23. The value of a click stays the same; we just stop paying to win customers we couldn't ship to, and the cut keeps deepening until the bid reaches zero at 3 days left.",
+   "tries": 1
+  },
+  "seat-cushion__change": {
+   "question": "Why is the bid different from July 2021?",
+   "answer": "The bid barely moved, from $1.49 to $1.48 at top of search and from $1.15 to $1.14 on rest of search, while product pages stayed at $0.80. Price is still $59.00, profit per order is still $17.20, and stock is healthy, so the only change is the star rating, which slipped from 3.89 to 3.87 over the last six months. That small dip nudged conversion down, for example from 8.7% to 8.6% at top of search, which lowers what each click is worth and therefore the bid.",
+   "tries": 1
+  },
+  "seat-cushion__stock": {
+   "question": "What happens to the bid when stock runs low?",
+   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so there's no cut and the bids equal the value of a click, $1.48 for top of search, $1.14 for rest of search and $0.80 for product pages. If you were down to 10 days of stock, you'd run out before the reorder arrives, so every bid gets multiplied by 0.39. That takes top of search to $0.58, rest of search to $0.44 and product pages to $0.31, even though each click is still worth exactly what it was. The point is to stop paying for clicks that end in a stockout, and the cut gets deeper the closer you get to running out.",
+   "tries": 1
+  },
+  "foot-file__why": {
+   "question": "Why is the bid what it is?",
+   "answer": "After the $7.65 product cost, the $2.55 referral fee and the $4.10 fulfillment fee, each $16.99 sale leaves only $2.70 of profit. Since this is a bought-once product, a new customer places just 1.05 orders a year, so that customer is worth $2.84. Multiply that by conversion on the category term \"electric foot file\" (7.5% at top of search, 5.8% on rest of search and 4% on product pages, all held back by the 3.58 star rating) and you get bids of $0.21, $0.16 and $0.11. Stock isn't a factor, since 45 days on hand comfortably covers the 21 day reorder lead time.",
+   "tries": 1
+  },
+  "foot-file__repeat": {
+   "question": "How do repeat orders change the bid?",
+   "answer": "Barely, because this foot file is a bought-once product. Each order makes $2.70 in profit, and a new customer places only 1.05 orders in a year, so a new customer is worth $2.84 instead of $2.70. That small lift flows straight into the bids, which are $0.21 for top of search, $0.16 for rest of search and $0.11 for product pages. On a product people rebuy often, repeat orders would raise the bid much more.",
+   "tries": 1
+  },
+  "panty-liners__why": {
+   "question": "Why is the bid what it is?",
+   "answer": "The bids are tiny because each order makes only $0.44 after the $2.88 product cost, the $0.58 referral fee and the $3.30 fulfillment fee come out of the $7.19 price. A new customer orders 1.98 times a year, so winning one is worth just $0.87. Multiply that by conversion, which reflects this category term and the 3.55 star rating, and you get a $0.06 bid on Top of search at 7.4%, $0.05 on Rest of search at 5.7% and $0.03 on Product pages at 4%. Stock isn't holding anything back since 45 days on hand covers the 21 day reorder lead time.",
+   "tries": 1
+  },
+  "panty-liners__change": {
+   "question": "Why is the bid different from July 2021?",
+   "answer": "Very little changed. Price, fees, profit per order of $0.44 and value per new customer of $0.87 are identical to July 2021, and with 45 days of stock against a 21 day reorder there's no stock cut either time. The real shift is the star rating slipping from 3.58 to 3.55, which edged conversion down (top of search went from 7.5% to 7.4%), so that bid moved from $0.07 to $0.06 and product pages from $0.04 to $0.03. The bigger issue is that the $3.30 fulfillment fee eats most of the $7.19 price, so these bids stay tiny either way.",
+   "tries": 1
+  },
+  "panty-liners__repeat": {
+   "question": "How do repeat orders change the bid?",
+   "answer": "Repeat orders roughly double what a click is worth, because a new customer here places 1.98 orders in a year instead of just one, and those reorders come without paying for another ad. That turns the $0.44 profit on a single order into $0.87 of value per new customer, and every bid is built on that bigger number. Even so, the bids stay small at $0.06 for Top of search, $0.05 for Rest of search and $0.03 for Product pages, since the base profit per order is thin once Amazon's fees come out.",
+   "tries": 1
+  },
+  "panty-liners__stock": {
+   "question": "What happens to the bid when stock runs low?",
+   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so the stock multiplier is 1 and the bids sit at their full click value of $0.06 on Top of search, $0.05 on Rest of search and $0.03 on Product pages. If you were down to 10 days of stock, you would run out before the reorder lands, so the multiplier drops to 0.39. That cuts the bids to $0.02, $0.02 and $0.01, even though the value of a click hasn't changed. The point is to avoid paying for shoppers you can't serve, and the bid keeps shrinking toward zero as the stockout gets closer.",
+   "tries": 1
+  },
+  "electrolyte-drops__why": {
+   "question": "Why is the bid what it is?",
+   "answer": "Each order leaves $14.80 after the $14.00 product cost, $6.00 referral fee and $5.20 fulfillment fee come out of the $39.99 price, and a new customer places 1.54 orders in a year, so winning one is worth $22.75. Multiply that by the conversion rate of each placement and you get the bid, $1.39 at top of search where 6.1% of clicks convert, $1.07 on rest of search at 4.7% and $0.75 on product pages at 3.3%. Conversion on a category term like electrolyte drops also depends on reviews, and a 3.22 star rating over the last six months keeps those rates and therefore the bids from going higher. Stock is not cutting the bid because 45 days on hand covers the 21 day reorder lead time.",
+   "tries": 1
+  },
+  "electrolyte-drops__placements": {
    "question": "Why do we bid less on product pages than at the top of search?",
-   "answer": "A new customer is worth only $0.87 to us here, because each order makes $0.44 and a new customer places 1.98 orders a year. Every bid is that $0.87 times the chance a click turns into an order. Shoppers convert at 7.4% at the top of search but only 4% on product pages, so a click there is worth $0.03 instead of $0.06, and we bid exactly that. Paying more on product pages would mean paying more for a click than the customer it brings in is likely to be worth.",
-   "tries": 2
+   "answer": "Every placement uses the same $22.75 value per new customer, so the only thing that changes the bid is how often a click turns into an order. At the top of search for \"electrolyte drops\" about 6.1% of clicks convert, which makes a click worth $1.39, while on product pages only 3.3% convert, so a click there is worth $0.75. We bid what each click is worth, so product pages get the lower bid.",
+   "tries": 1
+  },
+  "electrolyte-drops__change": {
+   "question": "Why is the bid different from July 2021?",
+   "answer": "The only thing that changed is your star rating from the last six months of reviews, which fell from 4 to 3.22. Price, costs, profit per order of $14.80 and the $22.75 value of a new customer are exactly the same as in July 2021, and stock is healthy in both periods. The lower rating cut conversion at top of search from 9.1% to 6.1%, so that bid dropped from $2.07 to $1.39, with rest of search going from $1.60 to $1.07 and product pages from $1.12 to $0.75. Lifting the rating is the lever that brings those bids back up.",
+   "tries": 1
   },
   "electrolyte-drops__stock": {
    "question": "What happens to the bid when stock runs low?",
-   "answer": "Right now you have 45 days",
-   "tries": 2
+   "answer": "Right now you have 45 days of stock against a 21 day reorder lead time, so the bids run at full value, $1.39 for top of search, $1.07 for rest of search and $0.75 for product pages. If you were down to 10 days of stock, you'd run out before the reorder lands, so the stock multiplier drops to 0.39. That cuts the bids to $0.54, $0.42 and $0.29 even though each click is still worth the same. The point is to stop paying for new customers you may not be able to ship to, and the cut gets deeper the closer you get to empty.",
+   "tries": 1
   }
  },
- "held_back": {
-  "magnesium-lotion__why": [
-   "no answer"
-  ],
-  "seat-cushion__change": [
-   "no answer"
-  ],
-  "foot-file__why": [
-   "no answer"
-  ],
-  "panty-liners__repeat": [
-   "no answer"
-  ],
-  "electrolyte-drops__why": [
-   "no answer"
-  ]
- }
+ "held_back": {}
 }
