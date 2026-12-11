@@ -3,11 +3,12 @@
 (function (root) {
   "use strict";
 
-  // Amazon referral fee schedule for Health & Personal Care (public seller fee table):
-  // 8% of the sale price for items at or under $10, 15% above.
+  // Amazon referral fee for Beauty, Health and Personal Care (sell.amazon.com/pricing):
+  // 8% of the sale price at $10 or less, 15% above, never under $0.30.
   function referralFee(price) {
-    return price * (price <= 10 ? 0.08 : 0.15);
+    return Math.max(0.3, price * (price <= 10 ? 0.08 : 0.15));
   }
+  const MIN_BID = 0.02; // Amazon's lowest Sponsored Products bid in the US
 
   // Fulfillment fee is an estimate by price band (assumption, labeled on the page).
   function fulfillmentFee(price) {
@@ -25,7 +26,6 @@
     { key: "rest", label: "Rest of search", cvr: 1.0 },
     { key: "product", label: "Product pages", cvr: 0.7 },
   ];
-  const CPC_TO_BID = 0.85; // second-price auction: paid CPC is about 85% of the bid (assumption)
 
   // Star rating moves conversion: 4.5 stars is the reference point.
   function ratingFactor(stars) {
@@ -65,12 +65,18 @@
     const rows = PLACEMENTS.map((pl) => {
       const cvr = baseCvr * pl.cvr;
       const clickValue = Math.max(0, cvr * valuePerOrder);
-      // In a second-price auction, bidding the click's value is the best bid: you pay
-      // about CPC_TO_BID of it, which leaves room for error. Stock cuts it.
-      const bid = clickValue * stock;
-      return { key: pl.key, label: pl.label, cvr, clickValue, bid: round2(bid), rawBid: bid };
+      // A break-even bid: pay at most what the click is worth. Amazon's auction usually charges
+      // less than the bid, so this is a ceiling. Stock cuts it; under Amazon's minimum it pauses.
+      const raw = clickValue * stock;
+      const paused = round2(raw) < MIN_BID;
+      return { key: pl.key, label: pl.label, cvr, clickValue, bid: paused ? 0 : round2(raw), rawBid: raw, paused };
     });
+    const base = rows[1].bid; // Campaign Manager: base bid serves rest of search
+    const topAdj = base > 0 ? Math.round((rows[0].bid / base - 1) * 100) : null;
+    // ACOS on the first order if every click cost the full bid (a ceiling): bid / (conversion x price).
+    const acos = rows[0].bid > 0 ? rows[0].bid / (rows[0].cvr * s.price) : null;
     return {
+      base, topAdj, acos, profitValue: contribution * ltv,
       cogs, ref, ful, contribution, ltv, valuePerOrder,
       ratingFactor: ratingFactor(s.stars), stock, baseCvr, rows,
       breakEvenAcos: contribution > 0 ? contribution / s.price : 0,
@@ -79,7 +85,7 @@
 
   function round2(v) { return Math.round(v * 100) / 100; }
 
-  const api = { explain, referralFee, fulfillmentFee, ratingFactor, stockFactor, ltvMultiplier, TERM_CVR, PLACEMENTS, CPC_TO_BID };
+  const api = { explain, referralFee, fulfillmentFee, ratingFactor, stockFactor, ltvMultiplier, TERM_CVR, PLACEMENTS, MIN_BID };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.BidMath = api;
 })(this);

@@ -88,6 +88,19 @@
 .facts div{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}
 .facts b{display:block;font:300 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}
 .facts span{font-size:14px;color:var(--ink-2)}
+.cm{margin:0 20px 14px;font-size:13.5px;color:var(--ink-2)}
+.cm b{color:var(--ink);font-weight:500}
+.trail svg{width:100%;height:auto}
+.rv{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;margin-top:14px}
+.rv h3{margin:0;font:300 22px/1.2 var(--serif)}
+.rvsub{margin:4px 0 10px;font-size:14px;color:var(--ink-2)}
+.themes{list-style:none;margin:0;padding:0}
+.themes li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--rule-soft);font-size:15px}
+.themes li b{font:300 24px/1 var(--serif)}
+.themes q{display:block;color:var(--ink-2);font-size:14px;margin-top:3px}
+.memo{margin-top:12px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:12px 14px}
+.memo span{font:12px/1.4 var(--mono);color:var(--ink-2)}
+.memo p{margin:6px 0 0;font-size:15px}
 .steps3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
 .steps3 div{border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
 .steps3 h3{margin:0 0 6px;font:300 20px/1.2 var(--serif)}
@@ -124,7 +137,7 @@
    </div>
   </div>
   <div class="knob" id="repeatk">
-   <label for="repeat">Customers who order again <output id="repeatv"></output></label>
+   <label for="repeat">Orders that lead to another order <output id="repeatv"></output></label>
    <input id="repeat" type="range" min="0" max="80" step="5">
    <p>Each repeat order brings profit without another ad click.</p>
   </div>
@@ -140,13 +153,14 @@
   </div>
  </div>
 
- <article class="out" aria-live="polite">
+ <article class="out">
   <div class="ohead"><h2 id="otitle"></h2><p id="osub"></p></div>
-  <div class="bids" id="bids"></div>
+  <div class="bids" id="bids" aria-live="polite"></div>
+  <p class="cm" id="cm"></p>
   <div id="flag"></div>
   <div class="math"><h3>How the bid is worked out</h3><ul class="steps" id="steps"></ul></div>
   <div class="trail">
-   <h3>The same bid over two years of real reviews</h3>
+   <h3>The same bid, month by month, from that month's recent reviews</h3>
    <div id="chart"></div>
    <input id="month" type="range" min="0" step="1" aria-label="Month of reviews used">
    <div class="scrub"><span id="monthv"></span><span id="monthn"></span></div>
@@ -162,34 +176,41 @@
 <div class="layout">
 <div class="content">
  <h2 id="found">What the real products show</h2>
- <p class="point">Each product's price and review history are real. With the same assumptions for every product, three things stand out.</p>
+ <p class="point">Each product's price and written reviews are real; the margins, repeat rates and conversion rates are assumptions, the same for every product. Three things stand out.</p>
  <div class="facts" id="facts"></div>
+
+ <h2 id="reviews">What the low-star reviews say</h2>
+ <p class="point">A bid that falls with the rating is a symptom. For the two products whose bid fell most, Claude read every written 1 and 2 star review from the year and grouped them by what went wrong. Code checks that each quote appears word for word in the review it cites.</p>
+ <div id="reviewsBody"></div>
 
  <h2 id="how">How it works</h2>
  <div class="steps3">
   <div><h3>1. Profit per order</h3><p>Price, minus product cost from your margin, minus Amazon's referral fee (8% at $10 or less in this category, 15% above), minus an estimated fulfillment fee.</p></div>
   <div><h3>2. Value of a new customer</h3><p>Bidding for profit, that is profit per order times the orders a new customer places in a year, since repeat orders need no ad. Bidding to a target, it is the target itself.</p></div>
-  <div><h3>3. Value of a click</h3><p>The share of clicks that buy, set by term type, placement and the star rating of the last six months of reviews, times the value of a new customer.</p></div>
-  <div><h3>4. The bid</h3><p>In a second-price auction the best bid is the click's value, since you pay a bit less than you bid. When stock will run out before a reorder lands, the bid is cut, to zero at 3 days left.</p></div>
+  <div><h3>3. Value of a click</h3><p>The share of clicks expected to buy, set by term type, placement and the average of the last six months of written reviews, times the value of a new customer.</p></div>
+  <div><h3>4. The bid</h3><p>The most a click is worth, so the bid breaks even at worst; Amazon's auction usually charges less. When stock runs out before a reorder lands, the bid is cut, to zero at 3 days left. Under Amazon's $0.02 minimum it pauses.</p></div>
  </div>
- <p class="note">"Ask why" answers were written ahead of time by Claude for each product's default settings, from the same numbers the page shows. Code checks every number in an answer against the bid math and keeps the answer only if each one matches. The breakdown above the answers is code and always follows your settings.</p>
+ <p class="note">"Ask why" answers were written ahead of time by Claude for each product's default settings, from the same numbers the page shows. Code keeps an answer only if every number in it is one the bid math produced and it follows the house style; it does not check the reasoning. The breakdown above the answers is code and always follows your settings.</p>
 
  <h2 id="limits">Limits</h2>
  <ul class="lim">
   <li>Conversion rates by term type and placement, the fulfillment fees, and the size of the rating effect are assumptions, the same for every product. A real account would fit them from its own search-term reports.</li>
-  <li>The rating uses reviews with text from the public dataset, which may differ from the star rating a shopper sees.</li>
+  <li>Conversion moves with the average of the last six months of written reviews, an assumption. Shoppers see the lifetime rating, which counts ratings without text and moves slowly, plus the newest reviews.</li>
+  <li>Price is the listing's 2023 price, used for every month, so the chart shows what the reviews alone did to the bid.</li>
+  <li>The referral fee uses the Beauty, Health and Personal Care row; a device like the foot file may fall under a different fee category.</li>
   <li>One product, one term and one placement at a time. Real bids also move with the hour, the competition and budgets, which this page leaves out.</li>
   <li>The products are real listings, shown by type only. Their margins, repeat rates and stock are invented defaults you can change.</li>
  </ul>
 </div>
 
 <aside class="side" aria-label="About this build">
- <nav aria-label="On this page"><a href="#tool">Work out a bid</a><a href="#found">What the real products show</a><a href="#how">How it works</a><a href="#limits">Limits</a></nav>
- <div><h3>Data</h3><p>Prices, lifetime ratings and dated reviews of six real listings come from Amazon Reviews 2023, Health and Personal Care (McAuley Lab, UC San Diego). Referral fee rates follow Amazon's public fee table for the category. Margins, repeat rates, stock, conversion rates and fulfillment fees are assumptions. Search terms are written from the product titles.</p></div>
+ <nav aria-label="On this page"><a href="#tool">Work out a bid</a><a href="#found">What the real products show</a><a href="#reviews">What the reviews say</a><a href="#how">How it works</a><a href="#limits">Limits</a></nav>
+ <div><h3>Data note</h3><p>Prices, lifetime ratings and dated reviews of six real listings come from Amazon Reviews 2023, Health and Personal Care (McAuley Lab, UC San Diego). Referral fee rates follow Amazon's public fee table for the category. Margins, repeat rates, stock, conversion rates and fulfillment fees are assumptions. Search terms are written from the product titles.</p></div>
  <div><h3>Run it yourself</h3><p>Python 3 and Node, no other packages for the page.</p><pre>python3 scripts/prep.py meta.jsonl.gz reviews.jsonl.gz docs/data.json
 node scripts/report.js
 node --test tests/*.test.js
-python3 scripts/ask.py data/ask_context.json docs/answers.json</pre></div>
+python3 scripts/ask.py data/ask_context.json docs/answers.json
+python3 scripts/themes.py data/low_reviews.json docs/summary.json docs/themes.json</pre></div>
  <div><a class="pill" href="https://github.com/pg2342-hub/bid-explainer">Code on GitHub</a></div>
 </aside>
 </div>

@@ -1,0 +1,155 @@
+{
+ "foot-file": {
+  "facts": {
+   "product": "Electric foot file, waterproof",
+   "price": 16.99,
+   "from_month": "2022-06",
+   "to_month": "2023-06",
+   "stars_from": 4.71,
+   "stars_to": 3.58,
+   "top_of_search_bid_from": 0.34,
+   "top_of_search_bid_to": 0.21,
+   "bid_change_pct": -37,
+   "written_reviews_in_window": 75,
+   "one_and_two_star_reviews": 20
+  },
+  "tries": 1,
+  "problems": [],
+  "note": "Between 2022-06 and 2023-06 the waterproof electric foot file fell from 4.71 to 3.58 stars, and in the 1 and 2 star reviews, 8 of the 20 say the unit broke or stopped working and 6 of the 20 say the battery dies or stops charging. Another 3 of the 20 raise safety worries such as a unit that would not shut off, a charging cord that got very hot and torn skin, and 2 of the 20 got a product that was used or missing parts. Because the lower rating means fewer shoppers buy after they click, we cut the top of search bid from $0.34 to $0.21 so we are not paying for premium placement that no longer pays back. We recommend the brand take the motor, battery and power switch failures to its manufacturer and check that returned units are not resold as new, since better ads cannot fix a product that stops working.",
+  "themes": [
+   {
+    "theme": "Breaks or stops working",
+    "review_ids": [
+     "foot-file-1",
+     "foot-file-6",
+     "foot-file-11",
+     "foot-file-12",
+     "foot-file-14",
+     "foot-file-17",
+     "foot-file-18",
+     "foot-file-20"
+    ],
+    "quote": "Broke the first time I tried to change the attachment",
+    "quote_review_id": "foot-file-12",
+    "count": 8,
+    "quote_month": "2023-04"
+   },
+   {
+    "theme": "Battery dies or stops charging",
+    "review_ids": [
+     "foot-file-3",
+     "foot-file-4",
+     "foot-file-7",
+     "foot-file-8",
+     "foot-file-13",
+     "foot-file-16"
+    ],
+    "quote": "Less than 90 days and it stopped charging the battery.",
+    "quote_review_id": "foot-file-13",
+    "count": 6,
+    "quote_month": "2023-04"
+   },
+   {
+    "theme": "Safety worries like overheating, no shut off, torn skin",
+    "review_ids": [
+     "foot-file-2",
+     "foot-file-9",
+     "foot-file-15"
+    ],
+    "quote": "The outlet cord was SUPER hot.",
+    "quote_review_id": "foot-file-9",
+    "count": 3,
+    "quote_month": "2022-12"
+   },
+   {
+    "theme": "Arrived used or missing parts",
+    "review_ids": [
+     "foot-file-10",
+     "foot-file-19"
+    ],
+    "quote": "Really disappointed and disgusted I would be sent a used product.",
+    "quote_review_id": "foot-file-19",
+    "count": 2,
+    "quote_month": "2022-10"
+   }
+  ]
+ },
+ "electrolyte-drops": {
+  "facts": {
+   "product": "Coconut water electrolyte drops, 2 pack",
+   "price": 39.99,
+   "from_month": "2022-06",
+   "to_month": "2023-06",
+   "stars_from": 4.13,
+   "stars_to": 3.22,
+   "top_of_search_bid_from": 2.19,
+   "top_of_search_bid_to": 1.39,
+   "bid_change_pct": -37,
+   "written_reviews_in_window": 61,
+   "one_and_two_star_reviews": 24
+  },
+  "tries": 2,
+  "problems": [],
+  "note": "Between 2022-06 and 2023-06 the rating for the coconut water electrolyte drops fell from 4.13 to 3.22 stars. Of the 24 low star reviews, 10 of the 24 say the drops taste too sweet or artificial because of stevia, and 6 of the 24 say the price is too high for what you get. The weaker rating means each click converts less often, so our top of search bid moved from $2.19 to $1.39, a change of -37%. We recommend the brand clearly state that the drops are sweetened with stevia in the title and description so buyers expecting unsweetened coconut flavor are not caught off guard.",
+  "themes": [
+   {
+    "theme": "Too sweet or artificial from stevia",
+    "review_ids": [
+     "electrolyte-drops-2",
+     "electrolyte-drops-5",
+     "electrolyte-drops-8",
+     "electrolyte-drops-9",
+     "electrolyte-drops-10",
+     "electrolyte-drops-13",
+     "electrolyte-drops-14",
+     "electrolyte-drops-15",
+     "electrolyte-drops-23",
+     "electrolyte-drops-24"
+    ],
+    "quote": "All I taste is stevia...not even a hint of coconut.",
+    "quote_review_id": "electrolyte-drops-5",
+    "count": 10,
+    "quote_month": "2022-10"
+   },
+   {
+    "theme": "Made people feel sick",
+    "review_ids": [
+     "electrolyte-drops-1",
+     "electrolyte-drops-4",
+     "electrolyte-drops-22"
+    ],
+    "quote": "this tasted artificial and made me nauseous afterwards",
+    "quote_review_id": "electrolyte-drops-22",
+    "count": 3,
+    "quote_month": "2023-02"
+   },
+   {
+    "theme": "Too expensive for what you get",
+    "review_ids": [
+     "electrolyte-drops-3",
+     "electrolyte-drops-6",
+     "electrolyte-drops-7",
+     "electrolyte-drops-11",
+     "electrolyte-drops-12",
+     "electrolyte-drops-17"
+    ],
+    "quote": "Overpriced and poor quality.",
+    "quote_review_id": "electrolyte-drops-6",
+    "count": 6,
+    "quote_month": "2022-11"
+   },
+   {
+    "theme": "Bottle got smaller or diluted",
+    "review_ids": [
+     "electrolyte-drops-16",
+     "electrolyte-drops-18",
+     "electrolyte-drops-21"
+    ],
+    "quote": "The bottle is half the size now and the solution has been diluted.",
+    "quote_review_id": "electrolyte-drops-16",
+    "count": 3,
+    "quote_month": "2023-01"
+   }
+  ]
+ }
+}
