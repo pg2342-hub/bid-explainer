@@ -14,65 +14,12 @@
    "one_and_two_star_reviews": 20
   },
   "tries": 2,
-  "problems": [],
-  "note": "Over the past year the electric foot file's rating fell from 4.71 to 3.58 stars, and 20 of the 75 written reviews in that period were one or two stars. Most of those reviews say the battery stops charging or the unit breaks within weeks or months, often just after the return window closes, and a few describe safety problems such as a hot cord, a unit that won't shut off, and torn skin. Because of the lower rating, our top of search bid dropped from 0.34 to 0.21, so the product shows up less in the spots that drive sales. We recommend the brand check the battery and motor quality of current stock with its manufacturer and look into the overheating and shutoff reports before we try to win back ad placement.",
-  "themes": [
-   {
-    "theme": "Battery won't hold or take a charge",
-    "review_ids": [
-     "foot-file-3",
-     "foot-file-4",
-     "foot-file-7",
-     "foot-file-8",
-     "foot-file-13",
-     "foot-file-16"
-    ],
-    "quote": "Can't even do one foot on a charge!",
-    "quote_review_id": "foot-file-7",
-    "count": 6,
-    "quote_month": "2022-07"
-   },
-   {
-    "theme": "Stops working or breaks soon after purchase",
-    "review_ids": [
-     "foot-file-1",
-     "foot-file-6",
-     "foot-file-11",
-     "foot-file-12",
-     "foot-file-14",
-     "foot-file-17",
-     "foot-file-18",
-     "foot-file-20"
-    ],
-    "quote": "Broke the first time I tried to change the attachment",
-    "quote_review_id": "foot-file-12",
-    "count": 8,
-    "quote_month": "2023-04"
-   },
-   {
-    "theme": "Safety problems like overheating, not shutting off, torn skin",
-    "review_ids": [
-     "foot-file-2",
-     "foot-file-9",
-     "foot-file-15"
-    ],
-    "quote": "The outlet cord was SUPER hot.",
-    "quote_review_id": "foot-file-9",
-    "count": 3,
-    "quote_month": "2022-12"
-   },
-   {
-    "theme": "Arrived used or missing parts",
-    "review_ids": [
-     "foot-file-10",
-     "foot-file-19"
-    ],
-    "quote": "Really disappointed and disgusted I would be sent a used product.",
-    "quote_review_id": "foot-file-19",
-    "count": 2,
-    "quote_month": "2022-10"
-   }
-  ]
+  "problems": [
+   "number not in the JSON: 37%",
+   "dollar amount without a $ sign"
+  ],
+  "note": null,
+  "themes": []
  },
  "electrolyte-drops": {
   "facts": {
@@ -89,68 +36,12 @@
    "one_and_two_star_reviews": 24
   },
   "tries": 2,
-  "problems": [],
-  "note": "Over the past year the average rating for the coconut water electrolyte drops fell from 4.13 to 3.22 stars, and 24 of the 61 written reviews in that time gave the lowest ratings. Most of those reviewers say the stevia sweetness and artificial aftertaste came as a surprise, and many others say the bottle got smaller and the price of 39.99 feels too high for the flavor. Because conversion has dropped, our top of search bid has come down from 2.19 to 1.39, and buying more traffic will not fix that. We recommend that the brand state stevia sweetening plainly in the product title and description, so shoppers know what they are getting before they buy a product they cannot return.",
-  "themes": [
-   {
-    "theme": "Stevia or artificial taste",
-    "review_ids": [
-     "electrolyte-drops-1",
-     "electrolyte-drops-2",
-     "electrolyte-drops-5",
-     "electrolyte-drops-8",
-     "electrolyte-drops-9",
-     "electrolyte-drops-10",
-     "electrolyte-drops-13",
-     "electrolyte-drops-14",
-     "electrolyte-drops-15",
-     "electrolyte-drops-23",
-     "electrolyte-drops-24"
-    ],
-    "quote": "STEVIA makes everything taste terrible.",
-    "quote_review_id": "electrolyte-drops-2",
-    "count": 11,
-    "quote_month": "2022-07"
-   },
-   {
-    "theme": "Too expensive for weak flavor",
-    "review_ids": [
-     "electrolyte-drops-3",
-     "electrolyte-drops-6",
-     "electrolyte-drops-7",
-     "electrolyte-drops-11",
-     "electrolyte-drops-12",
-     "electrolyte-drops-17"
-    ],
-    "quote": "Overpriced and poor quality.",
-    "quote_review_id": "electrolyte-drops-6",
-    "count": 6,
-    "quote_month": "2022-11"
-   },
-   {
-    "theme": "Smaller bottle, diluted formula",
-    "review_ids": [
-     "electrolyte-drops-16",
-     "electrolyte-drops-18",
-     "electrolyte-drops-21"
-    ],
-    "quote": "The bottle is half the size now and the solution has been diluted.",
-    "quote_review_id": "electrolyte-drops-16",
-    "count": 3,
-    "quote_month": "2023-01"
-   },
-   {
-    "theme": "Made people sick or arrived spoiled",
-    "review_ids": [
-     "electrolyte-drops-4",
-     "electrolyte-drops-19",
-     "electrolyte-drops-22"
-    ],
-    "quote": "This item came sealed but the when opened it was cloudy, clumpy, and moldy.",
-    "quote_review_id": "electrolyte-drops-19",
-    "count": 3,
-    "quote_month": "2023-04"
-   }
-  ]
+  "problems": [
+   "number not in the JSON: 06",
+   "number not in the JSON: 06",
+   "dollar amount without a $ sign"
+  ],
+  "note": null,
+  "themes": []
  }
 }
